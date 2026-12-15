@@ -1,0 +1,158 @@
+{
+  "optimizer": "AdamW",
+  "lr_max": 0.001,
+  "weight_decay": 1e-05,
+  "scheduler": "OneCycleLR per optimizer update",
+  "onecycle_pct_start": 0.3,
+  "allocator": "expandable_segments:True",
+  "resource_probe_guard_fraction": 0.9,
+  "hard_max_reserved_bytes": 21474836480,
+  "r1_runner_boundary_min_free_bytes": 2147483648,
+  "probe_inflight_min_free_bytes": 1073741824,
+  "accept_max_reserved_bytes": 19327352832,
+  "accept_min_device_free_bytes": 3221225472,
+  "one_seed_per_process": true,
+  "cuda_cache_policy": "none",
+  "status": "CNS9C_FULL_VALIDATION_AUTHORIZED",
+  "allowed_phases": [
+    "baseline",
+    "calibrate",
+    "controls"
+  ],
+  "order": [
+    [
+      "A0",
+      204
+    ],
+    [
+      "A0",
+      205
+    ],
+    [
+      "A0",
+      206
+    ],
+    [
+      "A1",
+      204
+    ],
+    [
+      "A1",
+      205
+    ],
+    [
+      "A1",
+      206
+    ],
+    [
+      "A2",
+      204
+    ],
+    [
+      "A2",
+      205
+    ],
+    [
+      "A2",
+      206
+    ],
+    [
+      "A3",
+      204
+    ],
+    [
+      "A3",
+      205
+    ],
+    [
+      "A3",
+      206
+    ]
+  ],
+  "allowed_seeds": [
+    204,
+    205,
+    206
+  ],
+  "alignn_version": "2025.4.1",
+  "model_parameters": 4026753,
+  "target": "formation_energy_peratom",
+  "unit": "eV/atom",
+  "main_loss": "MSE",
+  "counts": {
+    "train": 44574,
+    "evaluation": 5570,
+    "test": 5569
+  },
+  "batch_size": 128,
+  "drop_last": false,
+  "epochs": 300,
+  "updates_per_epoch": 349,
+  "total_steps": 104700,
+  "onecycle_total_steps": 104700,
+  "updates_all_runs": 1256400,
+  "validation_selection_rule": "earliest minimum raw official validation MAE",
+  "test_policy": {
+    "authorized": false,
+    "best": "primary_validation_selected",
+    "last": "sensitivity_fixed_epoch_300"
+  },
+  "history_gates": {
+    "A1_vs_A0": 0.01,
+    "A1_vs_A2": 0.005,
+    "A1_vs_A3": 0.005,
+    "seed_wins": 2,
+    "median_late_improvement": 0.01,
+    "relative_cost_limit": 1.25
+  },
+  "calibration_rule": {
+    "tau": 0.25,
+    "random_cap": 0.5
+  },
+  "common_calibration_batch_count": 6,
+  "calibration_reference_epochs": 300,
+  "start_reserve_gib": 17,
+  "disk_safety_gib": 5,
+  "no_other_dataset_training": true,
+  "pins": {
+    "R1/authorization.py": "3a92964a5b0b32d0846aeeeb2cf0c7348aed9a966b22ad5ec628bb0c4cb1c341",
+    "R1/checkpoint.py": "4d471f4961ed60517e6d97b6d99f7dc420f2ee086863c4149313de3818f0c2a1",
+    "R1/sampling.py": "a701019834f9bc3d843501f41a8e19227834eb85124f8fb865dc13eceddc5ff5",
+    "R1/pilot.py": "39ef5d4bb6a1f50c2992e7e11d851db0f7987843eb1329e1f62f4d80e7dd8136",
+    "R1/gpu_probe.py": "c7547cd60698e05dbcfe67b6ed108d8f84616270f56fb1547cb41853d5c443bf",
+    "R1/proposed_plan.json": "17b8054a4021825c8aaf53e2e2ebe610b2ab949b03b45c027d48ef58d980bb6e",
+    "R2/CNS9BR2_RUNTIME_PROFILE.json": "0db3cf4be9428f5ed26c47dee6cd5f36f1b5458a688f577932445ffa1fece22a",
+    "pilot_controls_r3/common.py": "84a3edde7051c5fc6009025d345d979df2bc9fa2499e3462de694762b7354389",
+    "cns9a/pilot.py": "08a2c4eecc13a4a4df35f8563a72abf5284a8a1ab451dd3fbe14cbf72f2e05f3",
+    "cns9a/common.py": "ef949325e294fb2b2d7aded6abea9ec3aefee1d62ab9d7ed68a88611bfd84357",
+    "cns9a/prepare_data.py": "08b255b72a8c9d56d267fcd419aad39024366800d78fed239de6efc1317bb89d",
+    "cns9a/frozen/archive_geometry.py": "d704c334956961c31ef4b4ab7d5af3cd9cd12255e4ab6d2932ca4c1c4d35cdf8",
+    "cns9a/frozen/cns_loss.py": "7b0e240ae4440d2dd0b6e9b11ce786d7d6184cd643258527a5cefd50306b6be2",
+    "cns9a/frozen/cns5_reference.py": "004a8e63db718fb96e295302bad4ea80fe92093305a792b5aaf53ed0fff1d1aa",
+    "cns9a/graph_data.py": "1e51a0963f31a29fed7887e5e7a3947bf27618c3931bb5b7264744c15efb6149",
+    "cns9a/integration.py": "745637dfcb1472776205ce3c2afad57f458314b0742c31322b895161c921871c",
+    "prepared/cache_manifest.json": "b5bfc1bd26f97156ff2f2f2bb80539e7f2c4233327feb5f7b6ec05869b844cff",
+    "upstream/alignn/models/alignn.py": "6a4d27111c68c4ba343195de90e667139bb11f63fc1ab791137e0f0dbe7dc8ec",
+    "upstream/alignn/graphs.py": "81bf47baa9035f91dd058e102b16bd9415147edc2d952c1a861f72305fbe01b8",
+    "<FROZEN_ROOT>/CNS-AtomNet-v1.0-Freeze/originals/AtomNet-GC-CNS/results/official_train_composition.json": "5422183bb868dc843cd35c100aedd91e1ced61a35adccbc67d3296ca8e4846f1",
+    "<FROZEN_ROOT>/CNS-AtomNet-v1.0-Freeze/originals/AtomNet-GC-CNS/results/official_train_composition.npz": "6937253caf83388b6616eb89542a75e082067a8659254f1a8b8f166847f9a2ee",
+    "<FROZEN_ROOT>/CNS-AtomNet-v1.0-Freeze/originals/AtomNet-GC-CNS/results/cns7/CNS7_EVALUATION_IDENTITIES.csv": "1452457051f06a8ac99702242403f0e90adec8e63b299b1f4bf37592d137ca82",
+    "<FROZEN_ROOT>/CNS-AtomNet-v1.0-Freeze/originals/AtomNet-GC-CNS/results/cns7b/CNS7B_TEST_CONFIG.json": "3dce384935a958d9d17562a0fdae4d6c6b050ebad87190921e6152f8ce910025",
+    "<FROZEN_ROOT>/CNS-AtomNet-v1.0-Freeze/originals/AtomNet-GC-CNS/results/cns6b/duplicate_audit.json": "e5cbb97d2d25708580aa1f3f6e711b791874ae46b34e9720322cc272ecfd0334",
+    "<FROZEN_ROOT>/CNS-AtomNet-v1.0-Freeze/originals/AtomNet-GC-CNS/dataset/json/atom_features(116d)_update01.json": "3e43565c53cac2e5f3ae8f2c5230fc651fd44391fb88020f0e146124f1e0b7cc",
+    "<FROZEN_ROOT>/CNS-AtomNet-v1.0-Freeze/originals/SCIBS-Select/results/S1_0_jid_manifest.csv": "3bc787bf2000325c030285db79850dc2d93deb9399ae15bf372c1cdf9caf1dbd",
+    "pilot_controls_r3/CNS9B_PILOT_FROZEN_CONFIG.json": "5a8561d54ad0ff8c02d8bbdbcf9ea15c25779a22b8264a4b7536cfa97c3b751f",
+    "CNS9B_summary_fix/CNS9B_SUMMARY_REPAIR.json": "6ea67a2fb25228f2d00359077ca18e961e80e75b493e4f1dbdc536c7e44674ea",
+    "CNS9B_summary_fix/CNS9B_PILOT_SUMMARY.json": "c9970a998c36b762ab48fabb3d05c869e6a658dc013ecbf0cfd8482d481c7486",
+    "CNS9C/CNS9C_PROTOCOL.md": "e8bd90ef825b2bd22e741d72dfcaf1e8d7590ee57b425ca242be542bafb99807",
+    "CNS9C/cal_stats.py": "24509c06e3e3299de60016fceda3938c88f7553c124b2a220351392cb5e82e82",
+    "CNS9C/calibrate.py": "47c5d2dcf55d34cb337bace4e2065a48145832608b54af97b09e1467a145b848",
+    "CNS9C/common.py": "24a569fea58bf8603a14046abae6b53833ab61e2891d35dc9a8fdd9ac51e5013",
+    "CNS9C/data.py": "92ce42fcf5c5b6906ca5e05c29c265d8021765a666bb9bd3dee72f74c39f86dd",
+    "CNS9C/engine.py": "1699c8f5953340d9b21736210ba514ae01d6033af2ed63cb6a57d37833c8fb70",
+    "CNS9C/queue.py": "aa55210d36184e4816dbbc1afd1d5d3109edae8a37c57728b91bfbab3c2f3596",
+    "CNS9C/run_cns9c.sh": "52f6cf3647f111bb1eae5925f58917688a0a2e283b4db94372985161bb475bd7",
+    "CNS9C/summarize.py": "a1f4ab55cb7004dc86b56c09a7b42e1de892acc820625e76a40fecda60c115bf",
+    "CNS9C/test_prepare.py": "c05a7f84023992de347df38367ace6a8d2fdf6efb44a8f82e49c5e3846c44ac1"
+  }
+}

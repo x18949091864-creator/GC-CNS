@@ -1,0 +1,35 @@
+
+GC-CNS
+
+Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction
+
+The original GC-CNS software contributions are distributed under
+the MIT License. See LICENSE for details.
+
+This repository uses independently acquired implementations of
+AtomNet and ALIGNN as backbone models.
+
+AtomNet:
+https://github.com/JieCoa/AtomNet
+Source snapshot identifier:
+aa274b88a04c7071554a6aaf4b3b72fac0edb630
+
+ALIGNN:
+https://github.com/usnistgov/alignn
+Implementation version: v2025.4.1
+Source snapshot identifier:
+f2366daa3413d28a825b46e34d001b5549b05a40
+
+The original copyright and license notices of AtomNet and ALIGNN
+are retained in THIRD_PARTY_LICENSES.
+
+Third-party software and datasets remain subject to their
+respective licenses and attribution requirements.
+
+The repository does not distribute complete upstream model trees,
+original crystal structure datasets, graph caches, trained model
+checkpoints, or structure-level prediction files.
+
+The research dataset v1.0.0 was published on 15 December 2026.
+Dataset DOI: https://doi.org/10.5281/zenodo.25220654
+See LICENSE_AUDIT.md for third-party terms and source attribution.

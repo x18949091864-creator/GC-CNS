@@ -1,0 +1,102 @@
+{
+  "jarvis/formation_train": {
+    "frozen_file": "AtomNet-GC-CNS/results/cns7/CNS7_FINAL_TRAIN_CONFIG.json",
+    "frozen_sha256": "6221bf47cbd01d7001a4365a7d42755fa17c7ef86e9c9cf24bd4ec4fa02ee342"
+  },
+  "jarvis/formation_test": {
+    "frozen_file": "AtomNet-GC-CNS/results/cns7b/CNS7B_TEST_CONFIG.json",
+    "frozen_sha256": "3dce384935a958d9d17562a0fdae4d6c6b050ebad87190921e6152f8ce910025"
+  },
+  "jarvis/formation_calibration": {
+    "frozen_file": "AtomNet-GC-CNS/results/cns6b/calibration.json",
+    "frozen_sha256": "6ce606cd4947f45d5be50f08def5665fbff6f8479f86275611f700d38a840cc1"
+  },
+  "alignn/formation_train": {
+    "frozen_file": "ALIGNN-GC-CNS/CNS9C/CNS9C_FROZEN_CONFIG.json",
+    "frozen_sha256": "a564ee25d4ed22a380e21477ca9b6c0a6558d1264ee6d19429e25be82d806fbb"
+  },
+  "alignn/formation_test": {
+    "frozen_file": "ALIGNN-GC-CNS/CNS9D/CNS9D_FROZEN_CONFIG.json",
+    "frozen_sha256": "8457a4d86687d1338a041a386ffc45107626a3db3551dc5019f4867d4f0b704f"
+  },
+  "alignn/formation_calibration": {
+    "frozen_file": "ALIGNN-GC-CNS/CNS9C/CNS9C_CALIBRATION.json",
+    "frozen_sha256": "282aaf447a5d1d3109de0ead0e9fbcc6dcc71242cb0f85d1f7781c36d36e325f"
+  },
+  "mp2018/formation_train_baseline": {
+    "frozen_file": "AtomNet-MP-GC-CNS/CNS10B_M0_FROZEN_PROTOCOL.json",
+    "frozen_sha256": "d3b2dd766d5bf7fb503cc0f71758ecea6ae9bbf161e2985dfbe43ee0b14516aa"
+  },
+  "mp2018/formation_train_controls": {
+    "frozen_file": "AtomNet-MP-GC-CNS/CNS10B_AUX_FROZEN_PROTOCOL.json",
+    "frozen_sha256": "d009b2f26241746564c38abf79c0e3f0a72316392934307c51cc196abec5e4bd"
+  },
+  "mp2018/formation_test": {
+    "frozen_file": "AtomNet-MP-GC-CNS/CNS10C/CNS10C_FROZEN_EVALUATION_PROTOCOL.json",
+    "frozen_sha256": "f567441d74c025f93dff0a0a401ac9b43ed62f603fc7dd1a832ca0fa2b1233fa"
+  },
+  "mp2018/formation_calibration": {
+    "frozen_file": "AtomNet-MP-GC-CNS/CNS10B_CALIBRATION_RESULTS.json",
+    "frozen_sha256": "df0a2c030b0e82f5a56bc87cf02ffc78149c4b21093924ae18059baf0cd77894"
+  },
+  "jarvis/total_train": {
+    "frozen_file": "GC-CNS-Total-Energy/CNS15E/CNS15E_FROZEN_TRAINING_PROTOCOL.json",
+    "frozen_sha256": "fdb800bfc3b80472bdafe3946b1285678e686bda9f52e3725c6eddf9f7c0649a"
+  },
+  "jarvis/total_test": {
+    "frozen_file": "GC-CNS-Total-Energy/CNS15E/CNS15F_FROZEN_TEST_PROTOCOL.json",
+    "frozen_sha256": "07b9763ec796c77edc2dad1900a14816e94d7a7b5dc0ff83c7e1f219115b735d"
+  },
+  "jarvis/total_calibration": {
+    "frozen_file": "GC-CNS-Total-Energy/CNS15E/CNS15E_CALIBRATION_RESULT.json",
+    "frozen_sha256": "0a17b8662e66a96a064406ff527d8a7d6cda2459618733233bccd76128d3d997"
+  },
+  "jarvis/atomref_train": {
+    "frozen_file": "GC-CNS-AtomRef/CNS16B/CNS16B_FROZEN_TRAINING_PROTOCOL.json",
+    "frozen_sha256": "ccf591edc4582f136c5cced1c56a6bb4fe6064a002c25bfae4b45c2188e70e7c"
+  },
+  "jarvis/atomref_test": {
+    "frozen_file": "GC-CNS-AtomRef/CNS16B/CNS16C_FROZEN_TEST_PROTOCOL.json",
+    "frozen_sha256": "fdf5cf060ef6c1511ae7c7177b05900a8fda54553d164ce5ff24db4b7555adbb"
+  },
+  "jarvis/rms_train": {
+    "frozen_file": "GC-CNS-RMS-CNS/POST-CRED-S2/S2_FROZEN_TRAINING_PROTOCOL.json",
+    "frozen_sha256": "037cb77740ac9e669faeaf28db298a6cb693d33730616c6dc4f83ae7bd02147f"
+  },
+  "jarvis/rms_calibration": {
+    "frozen_file": "GC-CNS-RMS-CNS/POST-CRED-S2/S2_GRADIENT_CALIBRATION.json",
+    "frozen_sha256": "fa5e814b7b61a990dcc14c3b7df331322dccb1b291d54e5fd96efaf76a9d0eea"
+  },
+  "jarvis/bandgap_train": {
+    "frozen_file": "GC-CNS-Bandgap/CNS17E_JARVIS_Full/FROZEN_PROTOCOL.json",
+    "frozen_sha256": "eb6ad5fb48ea96eb0b5475a56725230645e0799d8e6fad390e713ceae7b7e32c"
+  },
+  "mp2018/bandgap_train": {
+    "frozen_file": "GC-CNS-Bandgap/CNS17E_MP_Full/FROZEN_PROTOCOL.json",
+    "frozen_sha256": "49254b7b492d008292813b5d11039cd68a9a4dda5329ef96fed076b6dc49cf43"
+  },
+  "jarvis/bandgap_calibration": {
+    "frozen_file": "GC-CNS-Bandgap/CNS17E_JARVIS_Full/CALIBRATION_RESULT.json",
+    "frozen_sha256": "b1c62860a194f2d9e76683630ac2a81c7f676334b248ae7107d1a8e8197953a1"
+  },
+  "mp2018/bandgap_calibration": {
+    "frozen_file": "GC-CNS-Bandgap/CNS17E_MP_Full/CALIBRATION_RESULT.json",
+    "frozen_sha256": "8dc930f417361a4df4790d1833b2cfa8e6624dc3d5def7ef0b4e5067b83cd533"
+  },
+  "bandgap_test": {
+    "frozen_file": "GC-CNS-Bandgap/CNS17F_FROZEN_TEST_PROTOCOL.json",
+    "frozen_sha256": "93b44260e8b940715ed3badef4cf281e0e746a7678ab85ace93fd427a8e6cc03"
+  },
+  "mechanism/relative": {
+    "frozen_file": "GC_CNS_Mechanism_Audit/audit/CNS11A_EVALUATION_PROTOCOL.json",
+    "frozen_sha256": "63158bb58e974150a252a906efc80f92c4c46e958172fed168d6be41f3a9a6a6"
+  },
+  "mechanism/balance": {
+    "frozen_file": "CNS-8C-Balanced-Energy/CNS8C1_FROZEN_INPUTS.json",
+    "frozen_sha256": "395c6ee058f467852aafc8dc0134f39f3cb510fbeec4ee78a9e91dd9c4920e80"
+  },
+  "mechanism/mp_test": {
+    "frozen_file": "AtomNet-MP-GC-CNS/CNS10C/CNS10C_MP_MECHANISM_PROTOCOL.json",
+    "frozen_sha256": "b37dc92262c3cbca32f87745d512e6632fc7a39dc29cec9cc360797f01246474"
+  }
+}

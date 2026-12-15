@@ -1,0 +1,119 @@
+{
+  "arm_order": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "baseline": {
+    "amp": false,
+    "atom_init": "atom_features(116d)_update01",
+    "batch": 128,
+    "batch_accumulation": 1,
+    "checkpoint": {
+      "early_stopping": false,
+      "selection": "lowest official validation MAE, first tie"
+    },
+    "ddp": false,
+    "drop_last": false,
+    "early_stopping": false,
+    "edge_settings": {
+      "dim_in": 256,
+      "dim_rbf": 64,
+      "eneg_type": "newRBF",
+      "envelope": "simply",
+      "invariant": false,
+      "limitedUpdateEdge": 2,
+      "num_layers": 4,
+      "usePolynomial": 3
+    },
+    "epochs": 300,
+    "model": "AtomNet",
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.98
+      ],
+      "eps": 1e-08,
+      "lr": 0.001,
+      "type": "AdamW",
+      "weight_decay": 0.01
+    },
+    "pbc": {
+      "graph": "existing official cache",
+      "max_neighbours": -1,
+      "radius_angstrom": 5
+    },
+    "run_options": [
+      "--dataset",
+      "jarvis",
+      "--figshare_target",
+      "formation_energy_peratom",
+      "--threads",
+      "10",
+      "--workers",
+      "5",
+      "--epochs",
+      "300",
+      "--atom_init",
+      "atom_features(116d)_update01",
+      "--useElectronegativity",
+      "--batch",
+      "128",
+      "--disableUpdateEdge",
+      "--limitedUpdateEdge",
+      "2",
+      "--envelope_type",
+      "simply",
+      "--electronegativity_type",
+      "newRBF"
+    ],
+    "scheduler": {
+      "max_lr": 0.001,
+      "other_args": "official PyTorch 2.1.2 defaults",
+      "pct_start": 0.01,
+      "steps_per_arm": 104700,
+      "type": "OneCycleLR"
+    },
+    "swa": false,
+    "torch_threads": 10,
+    "train_workers": 5
+  },
+  "batch": 128,
+  "controls": "same seed and global optimizer step as CNS6B; no stateful RNG",
+  "epochs": 300,
+  "gradient_diagnostic_batch": 0,
+  "gradient_diagnostic_zero_based_epochs": [
+    0,
+    59,
+    119,
+    179,
+    239,
+    299
+  ],
+  "loader": "native RandomSampler on global PyTorch CPU stream, 5 persistent workers; private worker generators for restart isolation",
+  "mandatory_test_guard": true,
+  "manual_launch_only": true,
+  "no_global_timeout": true,
+  "output_checkpoint_policy": "two atomic epoch commits; best embedded throughout; stable best.ckpt and last.ckpt on completion",
+  "schema": "CNS7A-v1",
+  "seed_order": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "seed_split": 123,
+  "selection": "lowest full official validation MAE, earliest tie, zero-based epoch",
+  "steps_per_epoch": 349,
+  "target": {
+    "field": "formation_energy_peratom",
+    "loss": "MAE",
+    "normalization": "none",
+    "units": "eV/atom"
+  },
+  "train_rows": 44574,
+  "validation_metric": "FP32 batch mean absolute error sample-weighted across batches",
+  "validation_rows": 5570
+}

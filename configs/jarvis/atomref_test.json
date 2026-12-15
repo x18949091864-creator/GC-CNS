@@ -1,0 +1,93 @@
+{
+  "arms": [
+    "F3",
+    "F5",
+    "F0"
+  ],
+  "checkpoint_roles": {
+    "F0_limitation": "historical official Best only, seed-index comparison without strict pairing",
+    "primary": "best",
+    "supplementary": "last where historically available"
+  },
+  "coefficient_sha256": "d687416a4dfb818edb583e4fde286a13f7df16a5a0c282d0de8325b99e98e685",
+  "data": {
+    "archive": "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/original/jdft_3d-8-18-2021.json.zip",
+    "archive_sha256": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925",
+    "cache": "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_test_atom_features(116d)_update01.json_electronegativity.pt",
+    "cache_sha256": "e36b00d35bec07b6defe6c5ea9860c3c8068459978902b6b85bd00e161cd8c87",
+    "identity_csv": "<FROZEN_ROOT>/AtomNet-GC-CNS/results/cns7/CNS7_EVALUATION_IDENTITIES.csv",
+    "identity_sha256": "1452457051f06a8ac99702242403f0e90adec8e63b299b1f4bf37592d137ca82",
+    "official_split_previously_used_for_historical_evaluation": true,
+    "views": {
+      "confirmed_only": {
+        "column": "confirmed_only_keep",
+        "count": 5508,
+        "mask_sha256": "b3ffa32ec76e8d93f6df95e401332c64c015676f107fa6b000f577af6fe79785"
+      },
+      "conservative": {
+        "column": "sensitivity_keep",
+        "count": 5469,
+        "mask_sha256": "48619a3dc2097ec2bf0b2e8d584fceafc5e2d67b977fe48d27742d411ece0891"
+      },
+      "official": {
+        "column": "official_keep",
+        "count": 5569,
+        "mask_sha256": "f7b90e0186d87bedb1ba18e6f387496e6561a9bedb8b6d7cc5e290c343a0a9c5"
+      }
+    }
+  },
+  "inference": {
+    "F0_F3_policy": "reuse existing pinned CNS7B predictions for available roles; missing supplementary evaluations require test-stage authorization",
+    "F5_restore": "add frozen FP64 composition reference once, cast to native FP32 for compatible historical MAE",
+    "batch": 128,
+    "drop_last": false,
+    "dtype": "FP32",
+    "tail": 65,
+    "workers": 5
+  },
+  "label": "formation_energy_peratom",
+  "primary_comparison": {
+    "candidate": "F3",
+    "control": "F5",
+    "improvement_pct_at_least": 1.0,
+    "metric": "official Best MAE",
+    "wins_at_least": 4
+  },
+  "seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "statistics": {
+    "bootstrap": {
+      "composition": "canonical reduced integer bootstrap_group",
+      "draws": 2000,
+      "generator": "PCG64",
+      "interval": "two-sided percentile 95%, optional historical-family 98.3333% marked supplemental",
+      "method": "equal mean of per-structure absolute errors over five seeds per arm; paired composition-cluster resamples with all members and sample-count weighting",
+      "scope": "fixed models conditional on evaluation samples; independent of gate",
+      "seed": 20261126
+    },
+    "metrics": [
+      "MAE",
+      "RMSE",
+      "paired per-seed difference",
+      "wins",
+      "training and inference costs"
+    ],
+    "relative_improvement": "100*(mean_control-mean_candidate)/mean_control",
+    "seed_weighting": "equal, sample SD ddof=1",
+    "win": "strictly lower MAE"
+  },
+  "status": "FROZEN_AWAITING_SEPARATE_TEST_AUTHORIZATION",
+  "supplementary_comparison": {
+    "candidate": "F5",
+    "control": "F0",
+    "paired_initialization": false
+  },
+  "test_labels_read": 0,
+  "test_started": false,
+  "unit": "eV/atom"
+}

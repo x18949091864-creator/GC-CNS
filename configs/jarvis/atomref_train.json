@@ -1,0 +1,130 @@
+{
+  "actual_F3_paired_config": {
+    "actual_runtime": {
+      "cuda_matmul_tf32": false,
+      "cudnn_tf32": true,
+      "deterministic_algorithms": false,
+      "torch_version": "2.1.2+cu121"
+    },
+    "model": {
+      "amp": false,
+      "atom_init": "atom_features(116d)_update01",
+      "batch": 128,
+      "batch_accumulation": 1,
+      "checkpoint": {
+        "early_stopping": false,
+        "selection": "lowest official validation MAE, first tie"
+      },
+      "ddp": false,
+      "drop_last": false,
+      "early_stopping": false,
+      "edge_settings": {
+        "dim_in": 256,
+        "dim_rbf": 64,
+        "eneg_type": "newRBF",
+        "envelope": "simply",
+        "invariant": false,
+        "limitedUpdateEdge": 2,
+        "num_layers": 4,
+        "usePolynomial": 3
+      },
+      "epochs": 300,
+      "model": "AtomNet",
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.98
+        ],
+        "eps": 1e-08,
+        "lr": 0.001,
+        "type": "AdamW",
+        "weight_decay": 0.01
+      },
+      "pbc": {
+        "graph": "existing official cache",
+        "max_neighbours": -1,
+        "radius_angstrom": 5
+      },
+      "run_options": [
+        "--dataset",
+        "jarvis",
+        "--figshare_target",
+        "formation_energy_peratom",
+        "--threads",
+        "10",
+        "--workers",
+        "5",
+        "--epochs",
+        "300",
+        "--atom_init",
+        "atom_features(116d)_update01",
+        "--useElectronegativity",
+        "--batch",
+        "128",
+        "--disableUpdateEdge",
+        "--limitedUpdateEdge",
+        "2",
+        "--envelope_type",
+        "simply",
+        "--electronegativity_type",
+        "newRBF"
+      ],
+      "scheduler": {
+        "max_lr": 0.001,
+        "other_args": "official PyTorch 2.1.2 defaults",
+        "pct_start": 0.01,
+        "steps_per_arm": 104700,
+        "type": "OneCycleLR"
+      },
+      "swa": false,
+      "torch_threads": 10,
+      "train_workers": 5
+    },
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.98
+      ],
+      "eps": 1e-08,
+      "lr": 0.001,
+      "type": "AdamW",
+      "weight_decay": 0.01
+    },
+    "scheduler": {
+      "max_lr": 0.001,
+      "other_args": "official PyTorch 2.1.2 defaults",
+      "pct_start": 0.01,
+      "steps_per_arm": 104700,
+      "type": "OneCycleLR"
+    }
+  },
+  "arm": "F5",
+  "batch": 128,
+  "best": "lowest full validation MAE, earliest tie",
+  "coefficient_sha256": "d687416a4dfb818edb583e4fde286a13f7df16a5a0c282d0de8325b99e98e685",
+  "drop_last": false,
+  "epochs": 300,
+  "initial_and_epoch_orders": "same F3 seed, exact hashes, same row boundaries",
+  "label": "formation_energy_peratom",
+  "last": 300,
+  "loss": "FP32 MAE on training-only frozen AtomRef residual; no auxiliary loss",
+  "manifest_sha256": "3d0fd6dc24500a8295ae31d3397bfccd54642078daf5eb85801205ec2ff1ac4f",
+  "schema": "CNS16B-v1",
+  "seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "step_counts": {
+    "per_epoch": 349,
+    "per_model": 104700,
+    "total": 523500
+  },
+  "storage_reserve_GiB": 5,
+  "tail": 30,
+  "test_execution_authorized": false,
+  "test_protocol_sha256": "fdf5cf060ef6c1511ae7c7177b05900a8fda54553d164ce5ff24db4b7555adbb",
+  "validation": "once per full epoch, native FP32 sample-weighted batch MAE after adding FP64 Cmu once; RMSE supplementary"
+}

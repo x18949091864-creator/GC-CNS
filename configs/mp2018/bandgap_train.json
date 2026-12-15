@@ -1,0 +1,147 @@
+{
+  "arms": {
+    "B0": "MAE",
+    "B1": "MAE + lambda_C * mean(abs(P_C e))"
+  },
+  "batch_size": 128,
+  "calibration": {
+    "batches": 30,
+    "formula": "0.5 * RMS(random) / RMS(chemical)",
+    "fp64_RMS": "parameter gradient L2 norm RMS",
+    "lambda_R": 0.5,
+    "plan_sha256": "034275957ac425ffa6b8df77b523353aba98a9343ef43f72cef59d249080b010",
+    "projection": "FP64 thin-SVD relative tolerance 1e-10, per-row normalized; full rank -> zero",
+    "reference": "all five B0 Last300 in eval mode",
+    "reference_updates": 0,
+    "rng": "historical separate SeedSequence seeded by control seed and frozen step",
+    "scale_range": [
+      0.1,
+      10.0
+    ]
+  },
+  "checkpoint": "Complete validation every epoch. Best earliest minimum validation MAE; Last300. Two SHA-bound resume slots using first update and epoch commits.",
+  "dataset": "MP",
+  "drop_last": false,
+  "epochs": 300,
+  "files_sha256": {
+    "CNS17E_MP_Full/BANDGAP_SIDECAR.npz": "21e7a5009723990de22984377dc7990517e52a546b90d5697838a6046f911094",
+    "CNS17E_MP_Full/CALIBRATION_PLAN.json": "034275957ac425ffa6b8df77b523353aba98a9343ef43f72cef59d249080b010",
+    "CNS17E_MP_Full/PREFLIGHT.json": "232dbe58c336a351a125244a327a5bf7d0e2939ad881fed80eaa58f561232902",
+    "CNS17E_MP_Full/TEST_IDENTITIES_SEALED.json": "17a1a7afb491fa3eb60597d5e221f33cf391e36ced4c80236b2b40709404fe64",
+    "CNS17E_MP_Full/seeds/204/initial.pt": "5d92dd3b56c48861bde45a622a0c5b6286d999e3d7a086e91f42b940c9f0c75d",
+    "CNS17E_MP_Full/seeds/204/order_rng.pt": "f12706a94709f39e07205b0d149f9d135f8bc5293510b0db0338d42ba6f7a5cd",
+    "CNS17E_MP_Full/seeds/204/orders.json": "c33938a0fd95a08a6aff4d9611518e50aaab865cf422180e8f7cd756629ee4ad",
+    "CNS17E_MP_Full/seeds/204/orders.npy": "661617de47493bf59bd11a43883573511d5f9d5e30068c0ce8e3a53158ab1c9f",
+    "CNS17E_MP_Full/seeds/205/initial.pt": "2598d27fba88d5f8419ecd22d9eaa757bb012ea3dae39042aa6d2ab5026ebca7",
+    "CNS17E_MP_Full/seeds/205/order_rng.pt": "d1bbf33d3d19de47a720e7121aafd5e5fbc2f7413e96dc5b415642cbe94be52e",
+    "CNS17E_MP_Full/seeds/205/orders.json": "82161dbafc4b80524144ca79b4394f64cebf5bb5bfd29d8393716db3b7016258",
+    "CNS17E_MP_Full/seeds/205/orders.npy": "8978d3a8860eb3cb67651709ebf668213daff21ca4387c29fa91462e10e8f986",
+    "CNS17E_MP_Full/seeds/206/initial.pt": "6256b60a94c83f638f05d97bd88d81c6df6e54b4c22cc0f3dca7bbfb0269b356",
+    "CNS17E_MP_Full/seeds/206/order_rng.pt": "bf1fe785aadfa76d5e670f2d810e5ae78c8d83d90c7235987769d8958fa33acd",
+    "CNS17E_MP_Full/seeds/206/orders.json": "ee3e38b6c7c4a8d83f17d95958a9021971ab2209f11ed4037db1bda6d8154732",
+    "CNS17E_MP_Full/seeds/206/orders.npy": "9dc966616f34e33f6a637bb4222a2c7e2f87fff06e421ce27a35df05d19fa7cd",
+    "CNS17E_MP_Full/seeds/207/initial.pt": "8b861dddb624ced1a65a04a0d2285494ce82ce298f3c8551bfe9f4aabd59047a",
+    "CNS17E_MP_Full/seeds/207/order_rng.pt": "003f9f9213855b94ec32703b78274c940721bfcc5a8cacf1fbf2c6f6c66f2de2",
+    "CNS17E_MP_Full/seeds/207/orders.json": "f133b879e5ef65da0621152c108a59cd5543df85bdad6566c8ab59c7d56b6d02",
+    "CNS17E_MP_Full/seeds/207/orders.npy": "fa1d08b98e3864031ff2311aeddf4d46fa5a312f5e65e9ed03455c50db9e517e",
+    "CNS17E_MP_Full/seeds/208/initial.pt": "daa07e65cb63e34c91d3178ea0d50ca3635a3bc22a2c3da5aa908c951d6c494b",
+    "CNS17E_MP_Full/seeds/208/order_rng.pt": "ece61652c392cebed87188055bf20f245075d76ce652735c7b77ad2689f70ecf",
+    "CNS17E_MP_Full/seeds/208/orders.json": "ea53de74feb659d552469c2a4e105c17ffd54b69cebea29c6d75700f6be3bdfe",
+    "CNS17E_MP_Full/seeds/208/orders.npy": "6bac99e282e939b642b661721d92a62fee51d416f8ffc682b3a153b62c7dcd80",
+    "full17e.py": "e29eee2c05cc0ce6d63bb5b5692fb38d8b4d47fd554e8061a9e48807b1e3209e",
+    "full17e_data.py": "d295f4c5f729e6da8b02325ac9a4afaa3fceef53f30e12c8bd757829359c0a2d",
+    "run_cns17e.sh": "6d243127c1e49d6367c4394348f31a72dacc2321f3cb9f7687ca5bb8d2176d16"
+  },
+  "gpu_allocator": "default",
+  "groups": "all, exactly zero and strictly positive targets; empty group metrics null",
+  "initialization": "Fresh native AtomNet architecture, shared CPU initialization and Python/NumPy/CPU/CUDA RNG snapshots per paired seed.",
+  "libraries": {
+    "numpy": "1.26.4",
+    "torch": "2.1.2",
+    "torch-geometric": "2.6.1",
+    "torch-scatter": "2.1.2+pt21cu121"
+  },
+  "loader": "Selected read-only geometry, FP32 sidecar targets, one PyG batch per optimizer update",
+  "manifest_sha256": "9e4de0aa35140bd8b5d6f30b917f43745f5c9e31b010508faf6b23a3fd7716a1",
+  "min_disk_free_bytes": 5368709120,
+  "model": {
+    "args": {
+      "atom_init": "atom_features(116d)_update01",
+      "dim_in": 256,
+      "dim_rbf": 64,
+      "invariant": false,
+      "num_layers": 4,
+      "radius": 5.0,
+      "use_envelope": true
+    },
+    "cfg": {
+      "NormLayer": "LN",
+      "atom_init": "atom_features(116d)_update01",
+      "dim_in": 256,
+      "dim_rbf": 64,
+      "disableUpdateEdge": true,
+      "eneg_type": null,
+      "envelope": true,
+      "envelope_type": "cubic",
+      "invariant": false,
+      "limitedUpdateEdge": 2,
+      "max_neighbours": -1,
+      "model": "AtomNet",
+      "newEnvelope": true,
+      "normalizedElectronegativity": false,
+      "normalized_Polynomial": false,
+      "num_layers": 4,
+      "onlyAtomFeaUpdate": false,
+      "radius": 5.0,
+      "useElectronegativity": false,
+      "usePolynomial": 3,
+      "useSWA": false
+    },
+    "fp32": true,
+    "output": "unconstrained native linear readout; no clipping",
+    "parameters": 2497793,
+    "tf32": false
+  },
+  "official_test_rows_loaded": 0,
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "lr": 0.001,
+    "name": "AdamW",
+    "weight_decay": 0.01
+  },
+  "order": "Native uniform permutation without replacement. Explicit private torch.Generator per seed with frozen permutations shared across arms. Workers and global RNG do not advance the order.",
+  "scheduler": {
+    "max_lr": 0.001,
+    "name": "OneCycleLR",
+    "pct_start": 0.01,
+    "total_steps": 129900
+  },
+  "schema": "CNS17E-full-v1",
+  "seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "split": "Original native seed-123 train, validation and graph-retained sealed test",
+  "statistics": {
+    "aggregation": "equal seed mean and sample SD",
+    "formal_test": "separately frozen CNS17F, unopened in this stage",
+    "improvement": "100*(mean_B0-mean_B1)/mean_B0",
+    "unit": "eV",
+    "validation": "Best and Last, full native validation MAE/RMSE and zero/positive sample counts",
+    "win": "strictly lower MAE"
+  },
+  "tail_rows": 97,
+  "target": "gap pbe",
+  "train_rows": 55393,
+  "unit": "eV",
+  "updates_per_database": 1299000,
+  "updates_per_epoch": 433,
+  "updates_per_model": 129900,
+  "validation_rows": 6923
+}

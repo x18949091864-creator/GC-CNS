@@ -1,0 +1,11 @@
+# Numerical contract
+
+For each training crystal, divide its counts of elements 1–118 by its number of atoms. The rows of C sum to one. The frozen code uses FP64 NumPy thin SVD after excluding zero columns and keeps singular values strictly greater than 1e-10 times the leading singular value. With the retained left vectors Q, residual e = prediction − target becomes e − Q(Qᵀe). An explicit dense projector is unnecessary.
+
+The L1 auxiliary term is the mean of the projected absolute residual. The RMS term uses vector_norm divided by sqrt(B) for actual batch size B. Residual subtraction starts in the model dtype. Projection and reduction use FP64, Q is detached, and the scalar returns to the residual dtype. A full-row-rank batch returns the sum of an empty residual slice, which has an exactly zero gradient. The RMS zero vector uses the vector_norm zero subgradient. The retained column space is annihilated up to numerical precision. Any omitted singular directions can leave a small residual for shifts computed with the original C.
+
+The independent control RNG uses SeedSequence with the frozen seed, global optimizer step and fixed control branch. The random basis retains the constant direction and has the same rank. Shuffling permutes the rows of Q. The preserved functions and their source fingerprints appear in SOURCE_MAP.json.
+
+For an auxiliary loss X, collect squared parameter-gradient L2 norms on fixed eval-mode training references without updating parameters or buffers. Pool with FP64 summation. In the AtomNet protocols, lambda_X = 0.5 × sqrt(S_random/S_X). ALIGNN uses an MSE anchor with lambda_random = min(0.5, 0.25 G_MSE/G_random), then matches weighted random gradients. Pooled weights are fixed for subsequent training. This is a fixed-reference computation. A batch- or epoch-adaptive loss balancer would change the protocol.
+
+AtomRef uses the training SVD pseudoinverse on empirical fractions, zero coefficients for absent columns, and the original target scale for validation and test. It is a separate target transformation. See configs/jarvis/atomref_train.json. The offline residual and reaction helpers cover aligned arrays or supplied fixed coefficients. They do not enumerate or score a new convex hull.

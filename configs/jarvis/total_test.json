@@ -1,0 +1,92 @@
+{
+  "bootstrap": {
+    "cluster": "canonical reduced integer chemical composition in bootstrap_group",
+    "draws": 2000,
+    "generator": "NumPy PCG64",
+    "historical_implementation": "<FROZEN_ROOT>/AtomNet-GC-CNS/tools/cns7b_metrics.py",
+    "historical_implementation_sha256": "f68b924887a0130b1e3b4b8321465870cd66f35a12f23b77c6caf1522f56ba50",
+    "interval": "paired two-sided percentile 95% for absolute and relative MAE",
+    "method": "per-structure absolute errors averaged over 5 seeds per arm; sample composition groups with replacement; keep all member rows and weight by sample count; use identical draws for both arms within each view",
+    "scope": "conditional on these fixed trained models; separate seed SD; one preregistered primary contrast",
+    "seed": 20261126
+  },
+  "comparison": {
+    "best_selection": "minimum full validation MAE; earliest tie",
+    "candidate": "E1",
+    "control": "E0",
+    "formal_gate": {
+      "relative_improvement_at_least_percent": 2,
+      "seed_count": 5,
+      "wins_at_least": 4
+    },
+    "paired_absolute": "mean(E0 per-seed MAE - E1 per-seed MAE)",
+    "paired_relative_percent": "100*(Mean_E0-Mean_E1)/Mean_E0",
+    "percentiles": "linear interpolation",
+    "primary": "Best checkpoints on official full set",
+    "primary_metric": "per-seed MAE, equal-weight mean and sample SD (ddof=1)",
+    "seeds": [
+      204,
+      205,
+      206,
+      207,
+      208
+    ],
+    "supplementary": "Last at epoch 300 and historical sensitivity views",
+    "supplementary_metrics": [
+      "RMSE",
+      "median absolute error",
+      "P90 absolute error",
+      "P95 absolute error",
+      "mean signed error (prediction-target)"
+    ],
+    "win": "strictly lower MAE; equal is a tie"
+  },
+  "data": {
+    "archive": "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/original/jdft_3d-8-18-2021.json.zip",
+    "archive_sha256": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925",
+    "count": 5569,
+    "identity_csv": "<FROZEN_ROOT>/AtomNet-GC-CNS/results/cns7/CNS7_EVALUATION_IDENTITIES.csv",
+    "identity_sha256": "1452457051f06a8ac99702242403f0e90adec8e63b299b1f4bf37592d137ca82",
+    "mask_sha256_ascii_0_1": {
+      "confirmed_only": "b3ffa32ec76e8d93f6df95e401332c64c015676f107fa6b000f577af6fe79785",
+      "official": "f7b90e0186d87bedb1ba18e6f387496e6561a9bedb8b6d7cc5e290c343a0a9c5",
+      "sensitivity": "48619a3dc2097ec2bf0b2e8d584fceafc5e2d67b977fe48d27742d411ece0891"
+    },
+    "order": "official cache_index ascending",
+    "sha256": "e36b00d35bec07b6defe6c5ea9860c3c8068459978902b6b85bd00e161cd8c87",
+    "stable_key": "archive SHA256:raw_index, verified JID and graph payload",
+    "stat": [
+      64514,
+      327622075,
+      124357750,
+      1795216246573426259,
+      1795216246573426259
+    ],
+    "test_graph_cache": "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_test_atom_features(116d)_update01.json_electronegativity.pt",
+    "views": {
+      "confirmed_only": {
+        "column": "confirmed_only_keep",
+        "count": 5508
+      },
+      "conservative": {
+        "column": "sensitivity_keep",
+        "count": 5469
+      },
+      "official": {
+        "column": "official_keep",
+        "count": 5569
+      }
+    }
+  },
+  "evaluation_started": false,
+  "record_policy": "retain negative findings, checkpoint roles and all fixed views regardless of validation gate",
+  "schema": "CNS15F-v1",
+  "status": "FROZEN_AWAITING_SEPARATE_TEST_AUTHORIZATION",
+  "task": {
+    "field": "optb88vdw_total_energy",
+    "training_stage": "CNS15E",
+    "unit": "eV/atom"
+  },
+  "test_labels_decoded": 0,
+  "test_predictions_generated": 0
+}

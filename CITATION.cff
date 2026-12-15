@@ -1,0 +1,59 @@
+
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction"
+version: "1.0.0"
+type: software
+
+authors:
+  - family-names: Zang
+    given-names: Huaijuan
+    affiliation: "Hefei University of Technology"
+
+  - family-names: Xu
+    given-names: Jiawei
+    affiliation: "Hefei University of Technology"
+    email: "xujiawei@mail.hfut.edu.cn"
+
+  - family-names: Jin
+    given-names: Jing
+    affiliation: "Hefei University of Technology"
+
+  - family-names: Xu
+    given-names: Jiajia
+    affiliation: "Lingyang Industrial Internet Co., Ltd."
+
+repository-code: "https://github.com/x18949091864-creator/GC-CNS"
+
+license: MIT
+
+keywords:
+  - Stoichiometry
+  - Null-space projection
+  - Auxiliary supervision
+  - Formation energy
+  - Graph neural networks
+  - Chemometrics
+  - Materials informatics
+
+abstract: "A stoichiometric null-space auxiliary supervision framework for crystal formation energy prediction, including gradient-calibrated projected residual losses, matched projection controls, and numerical reproducibility tools."
+
+references:
+  - type: data
+    title: "Research data and reproducibility materials for stoichiometric null-space auxiliary supervision for crystal formation energy prediction"
+    authors:
+      - family-names: Zang
+        given-names: Huaijuan
+      - family-names: Xu
+        given-names: Jiawei
+      - family-names: Jin
+        given-names: Jing
+      - family-names: Xu
+        given-names: Jiajia
+    publisher:
+      name: "Zenodo"
+    year: 2026
+    date-released: "2026-12-15"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25220654"
+    url: "https://zenodo.org/records/25220654"

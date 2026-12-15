@@ -1,0 +1,7 @@
+# Linux reference stack. Install torch first, then the matching torch-scatter wheel.
+numpy==1.26.4
+torch==2.1.2
+torch-geometric==2.6.1
+jarvis-tools==2024.10.30
+yacs==0.1.8
+tqdm==4.67.3

@@ -1,0 +1,251 @@
+{
+  "backbone": "alignn",
+  "dataset": "jarvis",
+  "task": "formation",
+  "split_totals": {
+    "train": 44574,
+    "validation": 5570,
+    "test": 5569
+  },
+  "samples": [
+    {
+      "split": "train",
+      "split_position_zero_based": 0,
+      "raw_index": 45770,
+      "sample_id": "JVASP-21450",
+      "target": -0.50496,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "train",
+      "split_position_zero_based": 22287,
+      "raw_index": 45100,
+      "sample_id": "JVASP-38476",
+      "target": 0.36398,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "train",
+      "split_position_zero_based": 44573,
+      "raw_index": 11497,
+      "sample_id": "JVASP-1375",
+      "target": -0.52731,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 0,
+      "raw_index": 8987,
+      "sample_id": "JVASP-68836",
+      "target": 0.58743,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 2785,
+      "raw_index": 17788,
+      "sample_id": "JVASP-50726",
+      "target": -1.8684,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 5569,
+      "raw_index": 24391,
+      "sample_id": "JVASP-5650",
+      "target": -1.69125,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 0,
+      "raw_index": 37131,
+      "sample_id": "JVASP-38636",
+      "target": -0.02379,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 2784,
+      "raw_index": 34225,
+      "sample_id": "JVASP-35388",
+      "target": -0.58882,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 5568,
+      "raw_index": 3431,
+      "sample_id": "JVASP-90134",
+      "target": -0.58705,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "cell": true,
+        "label": true,
+        "edge_index": true,
+        "periodic_integer_images": true,
+        "edge_vectors": true,
+        "distance": true,
+        "direction": true,
+        "line_edge_index": true,
+        "angle_cosines": true,
+        "payload_identity": true
+      }
+    }
+  ],
+  "full_order_identity_sidecars": {
+    "train": true,
+    "validation": true,
+    "test": true
+  },
+  "historical_input_files": {
+    "ALIGNN-GC-CNS/CNS9C/prepared/train_00000.lmdb": {
+      "sha256": "37e04d6b05576f6ca322081b00a45da6a73a09d6746a7d7be841d5e543e00ac1",
+      "bytes": 13574144
+    },
+    "ALIGNN-GC-CNS/CNS9C/prepared/train_22272.lmdb": {
+      "sha256": "eb0e417c6b55d4265d1050fabea80dd71fa188055eb4969a28f3cb98386da7cb",
+      "bytes": 13864960
+    },
+    "ALIGNN-GC-CNS/CNS9C/prepared/train_44544.lmdb": {
+      "sha256": "bf9289746123c778bd83363ad441cd4b6a0fcbbd856e3349817d4717f7b7abb2",
+      "bytes": 1515520
+    },
+    "ALIGNN-GC-CNS/CNS9C/prepared/evaluation_00000.lmdb": {
+      "sha256": "04ae23fd0fc3ea50306a3b1e0c84891cd387f89cece9e80efd227758dacd9d3a",
+      "bytes": 13524992
+    },
+    "ALIGNN-GC-CNS/CNS9C/prepared/evaluation_02560.lmdb": {
+      "sha256": "86bed06d3952f8612778aadc03586d064ef5ff0195342259ea462b3436716024",
+      "bytes": 14020608
+    },
+    "ALIGNN-GC-CNS/CNS9C/prepared/evaluation_05376.lmdb": {
+      "sha256": "d873813f9df3433889765c0be701f2a544ac42a03cae36b5b99c5b04f027644a",
+      "bytes": 11091968
+    },
+    "ALIGNN-GC-CNS/CNS9D/prepared/test_00000.lmdb": {
+      "sha256": "16f6373eb1f34efae8c5f9df604e3ab965ca11161ff1702176f484a89a192272",
+      "bytes": 14888960
+    },
+    "ALIGNN-GC-CNS/CNS9D/prepared/test_02560.lmdb": {
+      "sha256": "dfa59409d120f83082db5f27aa0ab3eb4244e4521501c8c48caa7b8b56bb9f43",
+      "bytes": 13799424
+    },
+    "ALIGNN-GC-CNS/CNS9D/prepared/test_05376.lmdb": {
+      "sha256": "b4302a1aa1fdc7f53b2a43127c146191c7f3d86e25cdabdfa1e0ad38b194bb01",
+      "bytes": 10125312
+    }
+  },
+  "scope": "Three deterministic positions (first, middle, last) per split. Formation cache geometry and labels only.",
+  "jarvis_pyg_order_basis": "Shared frozen JARVIS identity sidecar plus exact sampled PyG payload position",
+  "tolerances": {
+    "geometry_atol": 2e-06,
+    "inferred_periodic_integer_atol": 2e-05
+  },
+  "status": "PASS"
+}

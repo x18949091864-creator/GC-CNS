@@ -1,0 +1,19 @@
+{
+  "backbone": "atomnet",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "step_counts": [
+    2,
+    2
+  ],
+  "checkpoint_pause_resume": true,
+  "parameters": 2508033,
+  "graphs": 14,
+  "training_rank": 3,
+  "calibration_ranks": [
+    3
+  ],
+  "fixed_gradient_lambda": 0.5579082136898318,
+  "predictions": 2,
+  "validation_mae_fixture": 0.2967060003429651
+}

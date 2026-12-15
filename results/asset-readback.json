@@ -1,0 +1,187 @@
+{
+  "plans": {
+    "alignn-formation": [
+      {
+        "seed": 204,
+        "sha256": "b75493b36923273e5abcbb6e51c559b22a627bb975e5d0d7460c62da9926be9a",
+        "state_entries": 279
+      },
+      {
+        "seed": 205,
+        "sha256": "7f181fe30c8737b490e82f6b97a3c55c3ad907f5736e642d4f4e544179d25bc8",
+        "state_entries": 279
+      },
+      {
+        "seed": 206,
+        "sha256": "c9ff1801ef856385971c5ceea391757e5079df5bdc34e8d6272add5f455e57b7",
+        "state_entries": 279
+      }
+    ],
+    "jarvis-bandgap": [
+      {
+        "seed": 204,
+        "sha256": "07d23d426f3dafdcac4e62e2d064a4716da294b1ee6ec3e0091af0f3de7d2e43",
+        "state_entries": 75
+      },
+      {
+        "seed": 205,
+        "sha256": "30c794f2aed916a7aa5ba05b44a6b27ab97d8e512085bb66d5a0a85fdca3ae9b",
+        "state_entries": 75
+      },
+      {
+        "seed": 206,
+        "sha256": "70952a09645f3ff56150e38944c5f98475dfaf5d40dfa2be0e922269a81fa1f5",
+        "state_entries": 75
+      },
+      {
+        "seed": 207,
+        "sha256": "34c350ce0d2bba9a161f78433f757f89c3d3c9e4cccbd6a60afe063a5faf33ca",
+        "state_entries": 75
+      },
+      {
+        "seed": 208,
+        "sha256": "28c79f4b61b052f3aae1d1ad0b228eb09a63cbf493114f27a969b6aa783111ea",
+        "state_entries": 75
+      }
+    ],
+    "jarvis-formation": [
+      {
+        "seed": 204,
+        "sha256": "9807ee5e649321750f8ad73ead733cf481f643034f7ec4777c7490814e104d51",
+        "state_entries": 77
+      },
+      {
+        "seed": 205,
+        "sha256": "cf99bbc6746502c9c895fb408f604f95bef50f0cc79fe8283521abda87f849b9",
+        "state_entries": 77
+      },
+      {
+        "seed": 206,
+        "sha256": "37b1c0bdb144028dfbc4bf6b95a76fa2775207b41a1f2e50258076f664575301",
+        "state_entries": 77
+      },
+      {
+        "seed": 207,
+        "sha256": "0cb7f4058444f1a82faf15a1020e7b9791ef1af0652d75101e1e278845de4c5d",
+        "state_entries": 77
+      },
+      {
+        "seed": 208,
+        "sha256": "684250cc6f5330b84ef36f9a275764e28a56c204315ea9f4086677ea612e1895",
+        "state_entries": 77
+      }
+    ],
+    "jarvis-rms": [
+      {
+        "seed": 204,
+        "sha256": "9807ee5e649321750f8ad73ead733cf481f643034f7ec4777c7490814e104d51",
+        "state_entries": 77
+      },
+      {
+        "seed": 205,
+        "sha256": "cf99bbc6746502c9c895fb408f604f95bef50f0cc79fe8283521abda87f849b9",
+        "state_entries": 77
+      },
+      {
+        "seed": 206,
+        "sha256": "37b1c0bdb144028dfbc4bf6b95a76fa2775207b41a1f2e50258076f664575301",
+        "state_entries": 77
+      },
+      {
+        "seed": 207,
+        "sha256": "0cb7f4058444f1a82faf15a1020e7b9791ef1af0652d75101e1e278845de4c5d",
+        "state_entries": 77
+      },
+      {
+        "seed": 208,
+        "sha256": "684250cc6f5330b84ef36f9a275764e28a56c204315ea9f4086677ea612e1895",
+        "state_entries": 77
+      }
+    ],
+    "jarvis-total": [
+      {
+        "seed": 204,
+        "sha256": "28782b0d3d53a2ba0ee7f347bdec85f42a29cdf0ed987b897386f39a9adbbf34",
+        "state_entries": 77
+      },
+      {
+        "seed": 205,
+        "sha256": "6d0ceb4e573724938c79fe9350a7ae8405fe4d80587455345ddaf690d6c8d48d",
+        "state_entries": 77
+      },
+      {
+        "seed": 206,
+        "sha256": "e46f34887e1010198da3e3b0fea4404509c95ec17813129e53357a90f1fb70d8",
+        "state_entries": 77
+      },
+      {
+        "seed": 207,
+        "sha256": "3ca7423815b1ff9691982f2efeca4eb71b1d4d644f07893c540c76c9719320c9",
+        "state_entries": 77
+      },
+      {
+        "seed": 208,
+        "sha256": "9947f8aab8b5e21c893fd520fb88dc13f843c74dcce8b58ec5578d0f625d79f0",
+        "state_entries": 77
+      }
+    ],
+    "mp2018-bandgap": [
+      {
+        "seed": 204,
+        "sha256": "9ecece5ab1cbc22e811ec444063d7fc1e62e282ab5e72c2318acbdd19980158d",
+        "state_entries": 75
+      },
+      {
+        "seed": 205,
+        "sha256": "d39e4d27bb1324c965edfb4ead60b4af72282ee014597107b8d50dea57db8cb7",
+        "state_entries": 75
+      },
+      {
+        "seed": 206,
+        "sha256": "e6c64f1ad8e2c6236780107d2844156257ae917e2207e7fe1fcfe8c00d33d4e7",
+        "state_entries": 75
+      },
+      {
+        "seed": 207,
+        "sha256": "a873c74f1efd0aafb07e05835e4d016c382ff0b7de2684cdcf0b10e390a1f43a",
+        "state_entries": 75
+      },
+      {
+        "seed": 208,
+        "sha256": "eb6f45bbb19ba03f47ecb2172e07477b206afc2dcd68d708356ebe295377060f",
+        "state_entries": 75
+      }
+    ],
+    "mp2018-formation": [
+      {
+        "seed": 204,
+        "sha256": "bfe42de708ba3532c5eb274abb36a24a7ebc24584707c3832afb76e48fb20f55",
+        "state_entries": 75
+      },
+      {
+        "seed": 205,
+        "sha256": "01c8eb50b9c92cf326e58a543a573293a994acf0768e2d44fa45ebcb65bd796b",
+        "state_entries": 75
+      },
+      {
+        "seed": 206,
+        "sha256": "2bcecedf56800dcc8d29dfd98fb83ee932bccea58d41570da69b0b1407a2d11a",
+        "state_entries": 75
+      },
+      {
+        "seed": 207,
+        "sha256": "049e3d9519f87af597ff830277db6b3993b411c989dc1b18813a5ad395f1e2a1",
+        "state_entries": 75
+      },
+      {
+        "seed": 208,
+        "sha256": "c46bd8cc64c9968fc42f2e4feca1ae6a9644000d277393771db3acb90aa4da59",
+        "state_entries": 75
+      }
+    ]
+  },
+  "unique_references_loaded": 28,
+  "total_aliases_resolved": 33,
+  "atomref_coefficients": 118,
+  "scope": "CPU checkpoint deserialization and alias resolution, without training or recalibration"
+}

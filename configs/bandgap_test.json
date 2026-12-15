@@ -1,0 +1,183 @@
+{
+  "bootstrap": {
+    "confidence": 0.95,
+    "draws": 2000,
+    "generator": "NumPy PCG64",
+    "group": "reduced integer chemical composition from sealed test identity",
+    "group_order": "sort canonical reduced-composition keys lexicographically",
+    "interval": "two-sided percentile, linear interpolation",
+    "method": "average absolute errors across five fixed models per arm within each sample, then resample composition groups with replacement; preserve multiplicity and sample count weights; use identical draws for both arms",
+    "metric": "MAE absolute and relative paired differences",
+    "reinitialize": "one independent generator initialized with the same frozen seed per dataset, view and role",
+    "scope": "all rows within each fixed view and checkpoint role; intervals conditional on fixed trained models; evaluate separately from the scientific improvement gate",
+    "seed": 20261126
+  },
+  "candidate": "B1",
+  "control": "B0",
+  "dataset_protocols": {
+    "JARVIS": "eb6ad5fb48ea96eb0b5475a56725230645e0799d8e6fad390e713ceae7b7e32c",
+    "MP": "49254b7b492d008292813b5d11039cd68a9a4dda5329ef96fed076b6dc49cf43"
+  },
+  "datasets": {
+    "JARVIS": {
+      "archive": {
+        "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/original/jdft_3d-8-18-2021.json.zip": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925"
+      },
+      "batch_steps": 349,
+      "dataset": "JARVIS",
+      "manifest_sha256": "64b05d8d18d9d8428ede68410960808cf32b2f6b79dac9b62e51c55c1ec7b038",
+      "native_pregraph_counts": {
+        "test": 5572,
+        "train": 44579,
+        "validation": 5572
+      },
+      "paired_epoch_order_hashes": 1500,
+      "retained_counts": {
+        "test": 5569,
+        "train": 44574,
+        "validation": 5570
+      },
+      "sidecar_sha256": "b047bde3ef7a3cfd5bb7d2917bf5999ffdb25c4cdd9f0764c379ba295e15f566",
+      "target": "optb88vdw_bandgap",
+      "test_cache": {
+        "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_test_atom_features(116d)_update01.json_electronegativity.pt": "e36b00d35bec07b6defe6c5ea9860c3c8068459978902b6b85bd00e161cd8c87"
+      },
+      "test_identifier_path": "<FROZEN_ROOT>/GC-CNS-Bandgap/CNS17E_JARVIS_Full/TEST_IDENTITIES_SEALED.json",
+      "test_identifier_sha256": "71663c66491093f4f428599312f64df4e8df8ca62f85cd7caca203996106f4f0",
+      "test_tail": 65,
+      "test_view_counts": {
+        "confirmed_only": 5508,
+        "conservative": 5469,
+        "official": 5569
+      },
+      "train_tail": 30,
+      "updates_per_model": 104700,
+      "validation_tail": 66
+    },
+    "MP": {
+      "archive": {
+        "<FROZEN_ROOT>/MP2018/raw/megnet.json.zip": "0f5deb0beebd22131b98ab2be551b12edfed9838841e627210f564c4e83f425f"
+      },
+      "batch_steps": 433,
+      "dataset": "MP",
+      "manifest_sha256": "9e4de0aa35140bd8b5d6f30b917f43745f5c9e31b010508faf6b23a3fd7716a1",
+      "native_pregraph_counts": {
+        "test": 6923,
+        "train": 55393,
+        "validation": 6923
+      },
+      "paired_epoch_order_hashes": 1500,
+      "retained_counts": {
+        "test": 6923,
+        "train": 55393,
+        "validation": 6923
+      },
+      "sidecar_sha256": "21e7a5009723990de22984377dc7990517e52a546b90d5697838a6046f911094",
+      "target": "gap pbe",
+      "test_cache": {
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_00000.pt": "97b3d8f7aafa525c105fb392190b9925253da3ae6b52b8357b4345580e88a937",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_00256.pt": "b7af523bf2f0ae22fa3a97ee80cdca3c98e69f5b44f3716ed9e76ad36c11a702",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_00512.pt": "1926daa372815ce259e27602eaead1f44d737b6be104f381db12acbdd3c4608a",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_00768.pt": "534dad8726237de7ffba79c92240be5643bc424902238811835fb077738332f0",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_01024.pt": "5b4135452239c7b3b8c08c209f0f155ad7cff06b0f473bcf49ee332c4e0f45ff",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_01280.pt": "d589dbf8fc7165c473c79a1ff696bcf4a0b738d0e8eba576ad248b7f4a457700",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_01536.pt": "98b90bc36b36a9f10a442ddbac23f27254dbfc62adb9d0034f70245fd11f0a46",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_01792.pt": "b310de4a8abb4ba58a3866291e4cb24bee326a6496435ab3e2a37e31ca0c1dbb",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_02048.pt": "6df1937ce28c9f86d02fc308686f00014c1822ea76539b246367fe4b23f6fadb",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_02304.pt": "5f23ea54ee5c87e0c8a747599adc9a19c12e6039a217456d79257d47227693b1",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_02560.pt": "fc89ae9b79ef718ac38c248f7f2c0fb1076a32a12070487d5e4f85c0926ae81d",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_02816.pt": "f3da7d8e2c72b41a8bf5fa92992bc581275465079d1dee46763096891a4f337b",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_03072.pt": "2171a7b11c929e2d610a578746d3fb689969305c9adb0a6e74b1fca0163df6d9",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_03328.pt": "165bb6174660ca84c0020e6dcb6a26b2ebb4f192faf1ecb78dac5904d245e6ed",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_03584.pt": "7366a9f335b93cc1892fccf71b6c0f9ebd4244eb7e62bf25b77317e5655040ed",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_03840.pt": "711a0b5695960a6c48cee46e793570b726cce4ac2c29a67978731a310a0dc685",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_04096.pt": "a2338a21e5d035abbd153065c664b6321f6f54dede491b984dd4c96904c94fa7",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_04352.pt": "44eaae9bdd115efd312fd32465b687ecdf5123d4ef5172024f10340f2dc5a8fd",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_04608.pt": "21bd47992a1fbae267e63b58bed6c27666753d1a2649ba37dbf26c62f7841902",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_04864.pt": "938f1809f7ffbcd931cf0da0b30e584fee136a63a910abcc8a5b195f2ed4c741",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_05120.pt": "136cfcfa62ef9fbe7460e372049e1d4913ee91c8c6b6d00ec67c598fb3be530f",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_05376.pt": "91e6546284f0de22cfae8bc4fd41fa2276a0f9ad7ba2e3cc0f12860ae220870b",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_05632.pt": "308689f5605d891c5e305cd17413179731f7e3c06fdd5f352d774b23f9f7a4eb",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_05888.pt": "95a1e1aac315746c82411d73b8347a503d0a3f2a827f88ad3bd0ba7f997bc5f3",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_06144.pt": "5db28f02cd6e0bb7d1bdd92275e30d7acb5e2c441c4a72e1a64f0def48344d7f",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_06400.pt": "005e3ad263d5e9bffba8bc7b198955950f4965669d3034e640867996687988ef",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_06656.pt": "a2f93b56928e09e90ff52dd7deb43255ae72e3d0cb27fe4d56874713baf604ad",
+        "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cache/test_06912.pt": "0c67c789a957cd56be6a14c7f853b2c5c8f00ca9f5e43a2e0482b22ed9bbb3ba"
+      },
+      "test_identifier_path": "<FROZEN_ROOT>/GC-CNS-Bandgap/CNS17E_MP_Full/TEST_IDENTITIES_SEALED.json",
+      "test_identifier_sha256": "17a1a7afb491fa3eb60597d5e221f33cf391e36ced4c80236b2b40709404fe64",
+      "test_tail": 11,
+      "test_view_counts": {
+        "confirmed_only": 6916,
+        "conservative": 6908,
+        "official": 6923
+      },
+      "train_tail": 97,
+      "updates_per_model": 129900,
+      "validation_tail": 11
+    }
+  },
+  "predictions": {
+    "batch_size": 128,
+    "best_selection": "full validation MAE minimum, earliest on exact tie",
+    "checkpoint_roles": [
+      "best",
+      "last"
+    ],
+    "comparison_target": "archive field in eV (FP64 for statistics)",
+    "drop_last": false,
+    "dtype": "FP32",
+    "inference": "eval and inference_mode, strictly native signed readout",
+    "order": "cache identity order, joined to original bandgap target by archive SHA256 and raw index"
+  },
+  "primary": {
+    "decision_per_dataset": true,
+    "gate_relative_pct_at_least": 2.0,
+    "gate_strict_wins_at_least": 4,
+    "metric": "official full test MAE with Best weight per seed",
+    "positive_paired_delta": "B0 minus B1",
+    "relative_pct": "100*(mean_B0-mean_B1)/mean_B0",
+    "seed_count": 5,
+    "win": "B1 lower than paired B0, exact ties are not wins",
+    "zero_denominator": "percentage undefined, cannot pass"
+  },
+  "retention": "retain every model, view and metric including negative results; no changes based on validation",
+  "schema": "CNS17F-v1",
+  "seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "status": "FROZEN_AWAITING_SEPARATE_TEST_AUTHORIZATION",
+  "supplementary": {
+    "cost": "include parameters, wall seconds, peaks allocated and reserved",
+    "group_empty": "report rows=0 and metrics unavailable",
+    "groups": [
+      "all",
+      "original target exactly zero",
+      "original target strictly positive"
+    ],
+    "metrics": [
+      "MAE",
+      "RMSE",
+      "negative_prediction_fraction"
+    ],
+    "per_seed": "include dataset, arm, seed, subgroup, role, sample counts, metrics and paired deltas",
+    "roles": [
+      "best",
+      "last"
+    ],
+    "seed_aggregation": "equally weighted means and sample SD, ddof=1",
+    "views": [
+      "official",
+      "confirmed_only",
+      "conservative"
+    ],
+    "views_basis": "historical geometric duplicate masks on unchanged native identities"
+  },
+  "test_inference_authorized": false,
+  "test_label_values_loaded_into_targets": 0,
+  "test_predictions_generated": 0
+}

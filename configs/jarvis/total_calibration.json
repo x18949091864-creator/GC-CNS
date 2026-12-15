@@ -1,0 +1,80 @@
+{
+  "batches": 30,
+  "csv_sha256": "eb95f8717b02033fd13979a23ddeb6b04b0903a597f6553e280587f49722e1ea",
+  "interpretation": "matching at fixed reference states",
+  "lambda_C": 1.311449829145207,
+  "lambda_R": 0.5,
+  "nontrivial_batches": 25,
+  "optimizer_updates": 0,
+  "per_seed_rms": {
+    "204": {
+      "chemical_parameter_grad_l2": 0.3063874695220153,
+      "mae_parameter_grad_l2": 2.25044887261193,
+      "random_parameter_grad_l2": 0.5777802074166276
+    },
+    "205": {
+      "chemical_parameter_grad_l2": 0.21021874512751337,
+      "mae_parameter_grad_l2": 3.5238286287973106,
+      "random_parameter_grad_l2": 0.89211712903338
+    },
+    "206": {
+      "chemical_parameter_grad_l2": 0.22146649967112186,
+      "mae_parameter_grad_l2": 1.7360937398516907,
+      "random_parameter_grad_l2": 0.7126889995428807
+    },
+    "207": {
+      "chemical_parameter_grad_l2": 0.2851342582864516,
+      "mae_parameter_grad_l2": 1.025175337157564,
+      "random_parameter_grad_l2": 0.6605068898508502
+    },
+    "208": {
+      "chemical_parameter_grad_l2": 0.29002064149300394,
+      "mae_parameter_grad_l2": 0.7699425694497285,
+      "random_parameter_grad_l2": 0.5927409117865089
+    }
+  },
+  "plan_sha256": "d38c18ac2d82e5446faecab455d23b77c33ee308319aba7e475c30198bf83a29",
+  "pooled_rms": {
+    "chemical_parameter_grad_l2": 0.2655282020803996,
+    "mae_parameter_grad_l2": 2.104267370801108,
+    "random_parameter_grad_l2": 0.6964538305031481
+  },
+  "protocol_sha256": "fdb800bfc3b80472bdafe3946b1285678e686bda9f52e3725c6eddf9f7c0649a",
+  "references": {
+    "204": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Total-Energy/CNS15E/runs/E0_seed204/last.pt",
+      "sha256": "28782b0d3d53a2ba0ee7f347bdec85f42a29cdf0ed987b897386f39a9adbbf34",
+      "state_digest": "acc8afc30e1c8d0d0231a13cda376e98205833defdb9c14998cc02d6d9a00dba"
+    },
+    "205": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Total-Energy/CNS15E/runs/E0_seed205/last.pt",
+      "sha256": "6d0ceb4e573724938c79fe9350a7ae8405fe4d80587455345ddaf690d6c8d48d",
+      "state_digest": "4bfdc2668f8ff534c375d81678c45b74c276272341c0db5584a488014e1e9023"
+    },
+    "206": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Total-Energy/CNS15E/runs/E0_seed206/last.pt",
+      "sha256": "e46f34887e1010198da3e3b0fea4404509c95ec17813129e53357a90f1fb70d8",
+      "state_digest": "0ec2a8a32e99f208ca7b5981090366d750dbfad785c7ea68ccc34477ec72c752"
+    },
+    "207": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Total-Energy/CNS15E/runs/E0_seed207/last.pt",
+      "sha256": "3ca7423815b1ff9691982f2efeca4eb71b1d4d644f07893c540c76c9719320c9",
+      "state_digest": "ff3383ac209d03497eb784d9f33843f00d341f5537940e2a8148d7089236daaf"
+    },
+    "208": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Total-Energy/CNS15E/runs/E0_seed208/last.pt",
+      "sha256": "9947f8aab8b5e21c893fd520fb88dc13f843c74dcce8b58ec5578d0f625d79f0",
+      "state_digest": "79f6e8a5de40b2a411acaae45ba6a94c3a91f7e81882c153597812c38b1748e6"
+    }
+  },
+  "relative_match_error": 0.0,
+  "scale_C": 2.622899658290414,
+  "status": "PASS",
+  "weighted_chemical_to_base": 0.1654860594635376,
+  "weighted_random_to_base": 0.1654860594635376
+}

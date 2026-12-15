@@ -1,0 +1,724 @@
+{
+  "pooled_unweighted_RMS": {
+    "chemical": 0.4222094476240961,
+    "random": 0.6070862302746672,
+    "shuffled": 0.49040708583514764,
+    "MSE": 0.024683153837762015
+  },
+  "weighted_aux_RMS": {
+    "chemical": 0.006170788459440504,
+    "shuffled": 0.006170788459440504,
+    "random": 0.006170788459440504
+  },
+  "weighted_aux_over_MSE": {
+    "chemical": 0.25,
+    "shuffled": 0.25,
+    "random": 0.25
+  },
+  "lambda": {
+    "chemical": 0.014615467498810009,
+    "shuffled": 0.012582992044113409,
+    "random": 0.010164599609924642
+  },
+  "random_to_aux_RMS_ratio": {
+    "chemical": 1.4378793124856164,
+    "shuffled": 1.237923039469992
+  },
+  "target_aux_over_MSE": 0.25,
+  "per_reference_RMS": {
+    "204": {
+      "chemical": 0.35611038288203656,
+      "random": 0.5204873925269877,
+      "shuffled": 0.47335815005443393,
+      "MSE": 0.019857565377742317
+    },
+    "205": {
+      "chemical": 0.4097819803754577,
+      "random": 0.7692327951960204,
+      "shuffled": 0.5260859379746402,
+      "MSE": 0.01970456212254463
+    },
+    "206": {
+      "chemical": 0.489945483449241,
+      "random": 0.4929856529177028,
+      "shuffled": 0.46974778036128334,
+      "MSE": 0.03232926814766066
+    }
+  },
+  "per_reference_weighted_aux_over_MSE": {
+    "204": {
+      "chemical": 0.2621026106672166,
+      "shuffled": 0.29994924971151593,
+      "random": 0.26642470244517036
+    },
+    "205": {
+      "chemical": 0.3039476431157593,
+      "shuffled": 0.33594936699867,
+      "random": 0.39680878577072276
+    },
+    "206": {
+      "chemical": 0.22149534152257916,
+      "shuffled": 0.18283224216610258,
+      "random": 0.15499892396136167
+    }
+  },
+  "per_batch_weighted_aux_over_MSE_diagnostic": [
+    {
+      "seed": 204,
+      "batch_position": 0,
+      "ratios": {
+        "chemical": 0.24490237730253397,
+        "shuffled": 0.26167232369737,
+        "random": 0.3329378458079101
+      }
+    },
+    {
+      "seed": 204,
+      "batch_position": 69,
+      "ratios": {
+        "chemical": 0.8300349361930698,
+        "shuffled": 0.776853278340191,
+        "random": 0.7417266495402761
+      }
+    },
+    {
+      "seed": 204,
+      "batch_position": 139,
+      "ratios": {
+        "chemical": 0.2789791491009278,
+        "shuffled": 0.29692384591490406,
+        "random": 0.272966745085707
+      }
+    },
+    {
+      "seed": 204,
+      "batch_position": 208,
+      "ratios": {
+        "chemical": 0.4816947289701234,
+        "shuffled": 0.5005735195351952,
+        "random": 0.40024184739683233
+      }
+    },
+    {
+      "seed": 204,
+      "batch_position": 278,
+      "ratios": {
+        "chemical": 0.15288542044903058,
+        "shuffled": 0.2766776027132256,
+        "random": 0.16440395532437785
+      }
+    },
+    {
+      "seed": 204,
+      "batch_position": 348,
+      "ratios": {
+        "chemical": 0.0,
+        "shuffled": 0.0,
+        "random": 0.0
+      }
+    },
+    {
+      "seed": 205,
+      "batch_position": 0,
+      "ratios": {
+        "chemical": 0.34610285946891556,
+        "shuffled": 0.3391418906462694,
+        "random": 0.3656683879910856
+      }
+    },
+    {
+      "seed": 205,
+      "batch_position": 69,
+      "ratios": {
+        "chemical": 0.26070556519765,
+        "shuffled": 0.2871367615640025,
+        "random": 0.20260609978428742
+      }
+    },
+    {
+      "seed": 205,
+      "batch_position": 139,
+      "ratios": {
+        "chemical": 0.40126323355575366,
+        "shuffled": 0.5179986208267494,
+        "random": 0.5066753904044209
+      }
+    },
+    {
+      "seed": 205,
+      "batch_position": 208,
+      "ratios": {
+        "chemical": 0.3775420343628587,
+        "shuffled": 0.34170863710210686,
+        "random": 0.8195803935740521
+      }
+    },
+    {
+      "seed": 205,
+      "batch_position": 278,
+      "ratios": {
+        "chemical": 0.2855745304055391,
+        "shuffled": 0.3578731159409675,
+        "random": 0.20764657959295993
+      }
+    },
+    {
+      "seed": 205,
+      "batch_position": 348,
+      "ratios": {
+        "chemical": 0.0,
+        "shuffled": 0.0,
+        "random": 0.0
+      }
+    },
+    {
+      "seed": 206,
+      "batch_position": 0,
+      "ratios": {
+        "chemical": 0.21027308681182283,
+        "shuffled": 0.24475350679136706,
+        "random": 0.25214736957312206
+      }
+    },
+    {
+      "seed": 206,
+      "batch_position": 69,
+      "ratios": {
+        "chemical": 0.23800832492087748,
+        "shuffled": 0.18667111941480594,
+        "random": 0.12797550157721257
+      }
+    },
+    {
+      "seed": 206,
+      "batch_position": 139,
+      "ratios": {
+        "chemical": 0.2938969388865463,
+        "shuffled": 0.19896119360254494,
+        "random": 0.16787201783000805
+      }
+    },
+    {
+      "seed": 206,
+      "batch_position": 208,
+      "ratios": {
+        "chemical": 0.15552696376242306,
+        "shuffled": 0.14972012818201894,
+        "random": 0.10006655414062653
+      }
+    },
+    {
+      "seed": 206,
+      "batch_position": 278,
+      "ratios": {
+        "chemical": 0.3123166686328927,
+        "shuffled": 0.2214554757986058,
+        "random": 0.19969019458858422
+      }
+    },
+    {
+      "seed": 206,
+      "batch_position": 348,
+      "ratios": {
+        "chemical": 0.0,
+        "shuffled": 0.0,
+        "random": 0.0
+      }
+    }
+  ],
+  "full_row_rank_records": 3,
+  "zero_grad_by_mode": {
+    "chemical": 3,
+    "random": 3,
+    "shuffled": 3,
+    "MSE": 0
+  },
+  "status": "CALIBRATION_COMPLETE",
+  "release_sha256": "a564ee25d4ed22a380e21477ca9b6c0a6558d1264ee6d19429e25be82d806fbb",
+  "manifest_sha256": "971a56146465fea2a3de336f9055a8147df4aada87d3f7d6353ea192666e6a05",
+  "full_inputs_sha256": "0647c70f8e892d94570b59280346ade53ca6e88064a19f1375d08e576c585cda",
+  "calibration_rule": {
+    "tau": 0.25,
+    "random_cap": 0.5
+  },
+  "source": "FULL_OFFICIAL_TRAINING_GRADIENTS",
+  "reference_sha256_by_seed": {
+    "204": "b75493b36923273e5abcbb6e51c559b22a627bb975e5d0d7460c62da9926be9a",
+    "205": "7f181fe30c8737b490e82f6b97a3c55c3ad907f5736e642d4f4e544179d25bc8",
+    "206": "c9ff1801ef856385971c5ceea391757e5079df5bdc34e8d6272add5f455e57b7"
+  },
+  "reference_mode": "eval",
+  "records": [
+    {
+      "seed": 204,
+      "batch_position": 0,
+      "raw_order_sha256": "28e8425666a5ae08870853a80b3c7e84dea5a4ee6b40b4e4b6e64dab72f09387",
+      "rank": 74,
+      "nullity": 54,
+      "squares": {
+        "MSE": 0.00047169282321855345,
+        "chemical": 0.13244020591613806,
+        "random": 0.506063537056687,
+        "shuffled": 0.20398912100492725
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6243221504,
+        "peak_allocated": 6077113856,
+        "peak_reserved": 6243221504,
+        "used": 7297105920,
+        "free": 18460114944,
+        "cuda_free": 18460114944,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18460114944,
+      "seconds": 0.8985180720919743
+    },
+    {
+      "seed": 204,
+      "batch_position": 69,
+      "raw_order_sha256": "7569ba80a77aa8d3faa304b609a927e8d1fbbd97c928473ce3bedcb4bb4bff0b",
+      "rank": 71,
+      "nullity": 57,
+      "squares": {
+        "MSE": 6.265016290403938e-05,
+        "chemical": 0.20206426991243254,
+        "random": 0.33360259360175293,
+        "shuffled": 0.23879892433543534
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6243221504,
+        "peak_allocated": 6155224576,
+        "peak_reserved": 6243221504,
+        "used": 7297105920,
+        "free": 18460114944,
+        "cuda_free": 18460114944,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18460114944,
+      "seconds": 0.412596439011395
+    },
+    {
+      "seed": 204,
+      "batch_position": 139,
+      "raw_order_sha256": "adc8f3e4b2e19f61decae2b1931d6396c31f0fb52bfd4459c32b594b786a4238",
+      "rank": 77,
+      "nullity": 51,
+      "squares": {
+        "MSE": 0.0004461343631266489,
+        "chemical": 0.16254879087174703,
+        "random": 0.3217396652849804,
+        "shuffled": 0.2484208171091015
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6557794304,
+        "peak_allocated": 6349068288,
+        "peak_reserved": 6557794304,
+        "used": 7611678720,
+        "free": 18145542144,
+        "cuda_free": 18145542144,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18145542144,
+      "seconds": 0.4271357449470088
+    },
+    {
+      "seed": 204,
+      "batch_position": 208,
+      "raw_order_sha256": "bac2a423513f5d34475efafa578092dfb7a5a83a12f5c22603f40f677a21d7b0",
+      "rank": 76,
+      "nullity": 52,
+      "squares": {
+        "MSE": 0.000159331978193956,
+        "chemical": 0.17306980850490478,
+        "random": 0.2470400603419402,
+        "shuffled": 0.2521568945916774
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6557794304,
+        "peak_allocated": 6409285632,
+        "peak_reserved": 6557794304,
+        "used": 7611678720,
+        "free": 18145542144,
+        "cuda_free": 18145542144,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18145542144,
+      "seconds": 0.424737736932002
+    },
+    {
+      "seed": 204,
+      "batch_position": 278,
+      "raw_order_sha256": "abf6283a5e45f105c47763b877b5c3cd89f45dc36766210eb75022b3e2d0eef7",
+      "rank": 77,
+      "nullity": 51,
+      "squares": {
+        "MSE": 0.0008294869447118819,
+        "chemical": 0.0907645535731216,
+        "random": 0.21699689839189507,
+        "shuffled": 0.4010418722965943
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6557794304,
+        "peak_allocated": 6257179136,
+        "peak_reserved": 6557794304,
+        "used": 7611678720,
+        "free": 18145542144,
+        "cuda_free": 18145542144,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18145542144,
+      "seconds": 0.4305464510107413
+    },
+    {
+      "seed": 204,
+      "batch_position": 348,
+      "raw_order_sha256": "e84dfc33984d16357d9cdfc2cf58943a8d7ff02151150261d90813a6c484fbca",
+      "rank": 30,
+      "nullity": 0,
+      "squares": {
+        "MSE": 0.00039664114423278244,
+        "chemical": 0.0,
+        "random": 0.0,
+        "shuffled": 0.0
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 1608961024,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.2056619089562446
+    },
+    {
+      "seed": 205,
+      "batch_position": 0,
+      "raw_order_sha256": "28e8425666a5ae08870853a80b3c7e84dea5a4ee6b40b4e4b6e64dab72f09387",
+      "rank": 74,
+      "nullity": 54,
+      "squares": {
+        "MSE": 0.000413288339420671,
+        "chemical": 0.23175979817761233,
+        "random": 0.5348690081088089,
+        "shuffled": 0.30022591843174246
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6077113856,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.40703866607509553
+    },
+    {
+      "seed": 205,
+      "batch_position": 69,
+      "raw_order_sha256": "7569ba80a77aa8d3faa304b609a927e8d1fbbd97c928473ce3bedcb4bb4bff0b",
+      "rank": 71,
+      "nullity": 57,
+      "squares": {
+        "MSE": 0.0007201968613442905,
+        "chemical": 0.2291534527702599,
+        "random": 0.2861381103341203,
+        "shuffled": 0.37502565324819603
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6155224576,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.5162953030085191
+    },
+    {
+      "seed": 205,
+      "batch_position": 139,
+      "raw_order_sha256": "adc8f3e4b2e19f61decae2b1931d6396c31f0fb52bfd4459c32b594b786a4238",
+      "rank": 77,
+      "nullity": 51,
+      "squares": {
+        "MSE": 0.0002634718501223327,
+        "chemical": 0.19859464565080864,
+        "random": 0.6546562076723998,
+        "shuffled": 0.4465021803386233
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6349068288,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.4096338850213215
+    },
+    {
+      "seed": 205,
+      "batch_position": 208,
+      "raw_order_sha256": "bac2a423513f5d34475efafa578092dfb7a5a83a12f5c22603f40f677a21d7b0",
+      "rank": 76,
+      "nullity": 52,
+      "squares": {
+        "MSE": 0.0002935293136154929,
+        "chemical": 0.19586492894195698,
+        "random": 1.9083325039918773,
+        "shuffled": 0.21646891857558212
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6409285632,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.4178428010782227
+    },
+    {
+      "seed": 205,
+      "batch_position": 278,
+      "raw_order_sha256": "abf6283a5e45f105c47763b877b5c3cd89f45dc36766210eb75022b3e2d0eef7",
+      "rank": 77,
+      "nullity": 51,
+      "squares": {
+        "MSE": 0.0003985402113298318,
+        "chemical": 0.15215480310195428,
+        "random": 0.1663187291232896,
+        "shuffled": 0.3223758142137983
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6257179136,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.4075093260034919
+    },
+    {
+      "seed": 205,
+      "batch_position": 348,
+      "raw_order_sha256": "e84dfc33984d16357d9cdfc2cf58943a8d7ff02151150261d90813a6c484fbca",
+      "rank": 30,
+      "nullity": 0,
+      "squares": {
+        "MSE": 0.00024059203481470348,
+        "chemical": 0.0,
+        "random": 0.0,
+        "shuffled": 0.0
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 1608961024,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.19730443705338985
+    },
+    {
+      "seed": 206,
+      "batch_position": 0,
+      "raw_order_sha256": "28e8425666a5ae08870853a80b3c7e84dea5a4ee6b40b4e4b6e64dab72f09387",
+      "rank": 74,
+      "nullity": 54,
+      "squares": {
+        "MSE": 0.0009330318895631369,
+        "chemical": 0.19312497692559147,
+        "random": 0.5741492726517168,
+        "shuffled": 0.35300957843020814
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6077113856,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.4067004609387368
+    },
+    {
+      "seed": 206,
+      "batch_position": 69,
+      "raw_order_sha256": "7569ba80a77aa8d3faa304b609a927e8d1fbbd97c928473ce3bedcb4bb4bff0b",
+      "rank": 71,
+      "nullity": 57,
+      "squares": {
+        "MSE": 0.0017260762407449945,
+        "chemical": 0.45773998096328805,
+        "random": 0.27361071623995836,
+        "shuffled": 0.3798799692799816
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6155224576,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.4072734279325232
+    },
+    {
+      "seed": 206,
+      "batch_position": 139,
+      "raw_order_sha256": "adc8f3e4b2e19f61decae2b1931d6396c31f0fb52bfd4459c32b594b786a4238",
+      "rank": 77,
+      "nullity": 51,
+      "squares": {
+        "MSE": 0.0008432598605394089,
+        "chemical": 0.340977820563584,
+        "random": 0.2300051166234609,
+        "shuffled": 0.21082899551373568
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6349068288,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.41609114094171673
+    },
+    {
+      "seed": 206,
+      "batch_position": 208,
+      "raw_order_sha256": "bac2a423513f5d34475efafa578092dfb7a5a83a12f5c22603f40f677a21d7b0",
+      "rank": 76,
+      "nullity": 52,
+      "squares": {
+        "MSE": 0.0011745750513056266,
+        "chemical": 0.1330046229164115,
+        "random": 0.11383560216603619,
+        "shuffled": 0.1662927473507368
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6409285632,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.5241026120493189
+    },
+    {
+      "seed": 206,
+      "batch_position": 278,
+      "raw_order_sha256": "abf6283a5e45f105c47763b877b5c3cd89f45dc36766210eb75022b3e2d0eef7",
+      "rank": 77,
+      "nullity": 51,
+      "squares": {
+        "MSE": 0.0006907818640245589,
+        "chemical": 0.31543205914498795,
+        "random": 0.26660841621499,
+        "shuffled": 0.21396657235145272
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 6257179136,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.4065601739566773
+    },
+    {
+      "seed": 206,
+      "batch_position": 348,
+      "raw_order_sha256": "e84dfc33984d16357d9cdfc2cf58943a8d7ff02151150261d90813a6c484fbca",
+      "rank": 30,
+      "nullity": 0,
+      "squares": {
+        "MSE": 0.0009033645676023534,
+        "chemical": 0.0,
+        "random": 0.0,
+        "shuffled": 0.0
+      },
+      "memory": {
+        "allocated": 83291136,
+        "reserved": 6578765824,
+        "peak_allocated": 1608961024,
+        "peak_reserved": 6578765824,
+        "used": 7632650240,
+        "free": 18124570624,
+        "cuda_free": 18124570624,
+        "retries": 0,
+        "ooms": 0
+      },
+      "nvml_min_free": 18124570624,
+      "seconds": 0.20217888604383916
+    }
+  ],
+  "optimizer_updates": 0,
+  "model_state_unchanged": true,
+  "seconds": 7.994163381983526
+}

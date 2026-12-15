@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+build/
+*.egg-info/
+.venv/
+.env
+*.ckpt
+*.pt
+*.npz
+*.tar.gz
+derived/
+upstream/
+references/
+GC-CNS-Public-v2-Result-Assets/
+GC-CNS-Calibration-Assets/

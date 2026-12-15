@@ -1,0 +1,80 @@
+{
+  "batches": 30,
+  "csv_sha256": "8d8199988197dad48d27a75f690b15e936027373715d9e9ab67529798c237543",
+  "interpretation": "matching at fixed reference states",
+  "lambda_C": 0.5869773811255032,
+  "lambda_R": 0.5,
+  "nontrivial_batches": 30,
+  "optimizer_updates": 0,
+  "per_seed_rms": {
+    "204": {
+      "chemical_parameter_grad_l2": 0.8072634812386653,
+      "mae_parameter_grad_l2": 2.529347439572394,
+      "random_parameter_grad_l2": 1.005530067755212
+    },
+    "205": {
+      "chemical_parameter_grad_l2": 0.4616583438160373,
+      "mae_parameter_grad_l2": 2.526343486931265,
+      "random_parameter_grad_l2": 0.8855021675562247
+    },
+    "206": {
+      "chemical_parameter_grad_l2": 0.5906729780584216,
+      "mae_parameter_grad_l2": 2.0559631077573037,
+      "random_parameter_grad_l2": 1.12894730549001
+    },
+    "207": {
+      "chemical_parameter_grad_l2": 0.5386788684862994,
+      "mae_parameter_grad_l2": 2.0578700905614076,
+      "random_parameter_grad_l2": 0.8873953995867876
+    },
+    "208": {
+      "chemical_parameter_grad_l2": 1.7516285441067818,
+      "mae_parameter_grad_l2": 2.5836879439060647,
+      "random_parameter_grad_l2": 1.5632971313847823
+    }
+  },
+  "plan_sha256": "034275957ac425ffa6b8df77b523353aba98a9343ef43f72cef59d249080b010",
+  "pooled_rms": {
+    "chemical_parameter_grad_l2": 0.956250469432383,
+    "mae_parameter_grad_l2": 2.362933214697499,
+    "random_parameter_grad_l2": 1.1225947924949065
+  },
+  "protocol_sha256": "49254b7b492d008292813b5d11039cd68a9a4dda5329ef96fed076b6dc49cf43",
+  "references": {
+    "204": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Bandgap/CNS17E_MP_Full/runs/B0_seed204/last.pt",
+      "sha256": "9ecece5ab1cbc22e811ec444063d7fc1e62e282ab5e72c2318acbdd19980158d",
+      "state_digest": "9c3d682ccd6f363f8afb1015412648ce6a037c81527f5b6c66e0b1381536bda6"
+    },
+    "205": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Bandgap/CNS17E_MP_Full/runs/B0_seed205/last.pt",
+      "sha256": "d39e4d27bb1324c965edfb4ead60b4af72282ee014597107b8d50dea57db8cb7",
+      "state_digest": "fb016f59aab353c8e788f980da468850dbaa0105e9e5d4d06c13d002808eb11a"
+    },
+    "206": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Bandgap/CNS17E_MP_Full/runs/B0_seed206/last.pt",
+      "sha256": "e6c64f1ad8e2c6236780107d2844156257ae917e2207e7fe1fcfe8c00d33d4e7",
+      "state_digest": "26aaf63b5303f6e5810d5d1a8180d06b64ca17c5a59ed57ab39a82a0f22ebc88"
+    },
+    "207": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Bandgap/CNS17E_MP_Full/runs/B0_seed207/last.pt",
+      "sha256": "a873c74f1efd0aafb07e05835e4d016c382ff0b7de2684cdcf0b10e390a1f43a",
+      "state_digest": "b93d79edf64228cf4e3d6fa2643ed03f86a239194853bfa9ed4a3e442ac12f64"
+    },
+    "208": {
+      "epoch": 300,
+      "path": "<FROZEN_ROOT>/GC-CNS-Bandgap/CNS17E_MP_Full/runs/B0_seed208/last.pt",
+      "sha256": "eb6f45bbb19ba03f47ecb2172e07477b206afc2dcd68d708356ebe295377060f",
+      "state_digest": "ddfd6a52a8d79256142404a7506fe8ad7b249ddd66d2600311515b6f23e35a9d"
+    }
+  },
+  "relative_match_error": 0.0,
+  "scale_C": 1.1739547622510065,
+  "status": "PASS",
+  "weighted_chemical_to_base": 0.23754264096681638,
+  "weighted_random_to_base": 0.23754264096681638
+}

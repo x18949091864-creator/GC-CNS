@@ -1,0 +1,88 @@
+{
+  "exploratory": true,
+  "official_preregistration": false,
+  "arms": [
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "views": [
+    "official",
+    "conservative (CNS7B sensitivity_keep)"
+  ],
+  "best_only": true,
+  "asset_manifest_sha256": "08b1918362de8541fa59b198efd29395270c7c0eb4e1f5d1dfe20a810fa024ab",
+  "rank_rtol": 1e-10,
+  "leverage_tol": 1e-12,
+  "batch_size": 128,
+  "batch_seeds": [
+    20261205,
+    20261206,
+    20261207
+  ],
+  "batch_rule": "NumPy PCG64 fixed ordering, frozen independently of predictions, retain tail; all seeds reported",
+  "same_composition": "CNS7B primitive normalized composition, all within-group unordered pairs, official and sensitivity views",
+  "rank_tie_eV_atom": 1e-08,
+  "ties": "exclude true near-zero gaps from pair ranking only; predicted gaps in deadband do not win; lowest set requires all predicted tied minima within true minimum deadband; error metrics include all pairs",
+  "balance": "unchanged CNS8C1 cross 2380, exact rational atom-fraction weights, archived decimal DFT labels, separately preserve historical same and cross_3d on disk",
+  "balance_stratification": "compound count, element count and pre-fixed distinct candidate compositions bins 0–5, 6–15, 16+; Spearman compound-count vs absolute error",
+  "extra_sparse": "defer new search under protected CPU budget; existing cross includes multiple compound counts",
+  "shuffle_draws": 1000,
+  "shuffle_seed": 20261208,
+  "shuffle_scope": "pool all unique participating crystals of that evaluation set; within that pool permute globally or within exact element set; synchronized index across all arms/seeds; freeze same indices for each draw via PCG64",
+  "shuffle_denominator_floor": 1e-15,
+  "comparisons": [
+    [
+      "F3",
+      "F0"
+    ],
+    [
+      "F3",
+      "F2"
+    ],
+    [
+      "F3",
+      "F4"
+    ],
+    [
+      "F1",
+      "F0"
+    ],
+    [
+      "F1",
+      "F2"
+    ],
+    [
+      "F3",
+      "F1"
+    ]
+  ],
+  "primary_metrics": [
+    "official global perp MAE and MSE",
+    "official batch perp MAE across all three seeds",
+    "cross balanced MAE",
+    "cross global and conditional eta and historical R"
+  ],
+  "supplementary_metrics": [
+    "conservative residual and relative energy views",
+    "all micro/macro relative scores",
+    "balanced RMSE and strata",
+    "same-composition cancellation"
+  ],
+  "statistics": "five-seed means and sample SD; same-number paired descriptive contrasts, no sample bootstrap for shared phases; permutation intervals describe null variability, not estimate uncertainty; report all directions and negatives",
+  "descriptive_decisions": "residual support requires positive F3−control improvement in global official and all three official batches with at least 3 seed wins each; mixed directions are partial; no causal or significance claim. Mechanism scorecards distinguish negative and mixed evidence.",
+  "neg_result": "retain all frozen comparisons, including negative values of R improvement and eta; no training action",
+  "commands": [
+    "bash run_cns11a.sh launch",
+    "bash run_cns11a.sh resume"
+  ]
+}

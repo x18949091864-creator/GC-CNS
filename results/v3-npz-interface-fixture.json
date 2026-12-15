@@ -1,0 +1,127 @@
+{
+  "campaign": "jarvis-formation",
+  "unit": "eV/atom",
+  "split": "validation",
+  "role": "best",
+  "view": "official",
+  "samples": 3,
+  "seeds": [
+    204,
+    205
+  ],
+  "composition_clusters": 2,
+  "bootstrap_draws": 32,
+  "bootstrap_seed": 20261126,
+  "inputs": [
+    {
+      "side": "control",
+      "seed": 204,
+      "arm": "F0",
+      "prediction_sha256": "086bb96c62c5bdf97382cdf3bddc01e97f8b95e2a33a38718a3004a262fe4481",
+      "checkpoint_sha256": "5a5789c9b98f60bec86386a0316d48f43b380d5c7e7f7ce0465f115fd6bc3254"
+    },
+    {
+      "side": "control",
+      "seed": 205,
+      "arm": "F0",
+      "prediction_sha256": "6f9feea8f98c734451ed058a6118e2d02d9cb8214279b82d3f3152b9f8181d2d",
+      "checkpoint_sha256": "cd35541872b5f0839d65e590c9e4b3b79b6d1e785c07e8b783497072b076dfa7"
+    },
+    {
+      "side": "candidate",
+      "seed": 204,
+      "arm": "F3",
+      "prediction_sha256": "0f10b07ac87fd96ea2947bcc3caf463252ffe3427ba1af3d856c170a88709db9",
+      "checkpoint_sha256": "d888c5f05e92e219fbbd8a95ee4023ff75376fe4f0c39fece522484a945015fe"
+    },
+    {
+      "side": "candidate",
+      "seed": 205,
+      "arm": "F3",
+      "prediction_sha256": "c6e69d80de2c9b704fbe9d26e3b983db71a4062d6917cd155e8b2247b18eaba1",
+      "checkpoint_sha256": "26af912322da3911e13920a0ca8520f44840d404f2908d8d7348812914955d01"
+    }
+  ],
+  "per_seed": [
+    {
+      "side": "control",
+      "seed": 204,
+      "MAE": 0.25,
+      "RMSE": 0.25
+    },
+    {
+      "side": "control",
+      "seed": 205,
+      "MAE": 0.25,
+      "RMSE": 0.25
+    },
+    {
+      "side": "candidate",
+      "seed": 204,
+      "MAE": 0.0,
+      "RMSE": 0.0
+    },
+    {
+      "side": "candidate",
+      "seed": 205,
+      "MAE": 0.0,
+      "RMSE": 0.0
+    }
+  ],
+  "summary": {
+    "MAE": {
+      "control": {
+        "mean": 0.25,
+        "sample_sd": 0.0
+      },
+      "candidate": {
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "relative_improvement_pct": 100.0,
+      "delta_control_minus_candidate": [
+        0.25,
+        0.25
+      ],
+      "candidate_wins": 2,
+      "ties": 0,
+      "bootstrap_95": {
+        "absolute": [
+          0.25,
+          0.25
+        ],
+        "relative_pct": [
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "RMSE": {
+      "control": {
+        "mean": 0.25,
+        "sample_sd": 0.0
+      },
+      "candidate": {
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "relative_improvement_pct": 100.0,
+      "delta_control_minus_candidate": [
+        0.25,
+        0.25
+      ],
+      "candidate_wins": 2,
+      "ties": 0,
+      "bootstrap_95": {
+        "absolute": [
+          0.25,
+          0.25
+        ],
+        "relative_pct": [
+          100.0,
+          100.0
+        ]
+      }
+    }
+  }
+}

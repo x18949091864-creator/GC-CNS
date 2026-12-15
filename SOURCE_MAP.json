@@ -1,0 +1,100 @@
+{
+  "gc_cns/composition.py": [
+    {
+      "file": "AtomNet-GC-CNS/losses/cns5_reference.py",
+      "symbol": "composition",
+      "line": 6,
+      "end_line": 10,
+      "sha256": "004a8e63db718fb96e295302bad4ea80fe92093305a792b5aaf53ed0fff1d1aa",
+      "function_text_sha256": "4c77e54d1ecdd1aa0394cf32e6f5c66482af397a296e3cf268aceda2e9b207af",
+      "namespace_change": null
+    },
+    {
+      "file": "AtomNet-GC-CNS/losses/cns5_reference.py",
+      "symbol": "basis",
+      "line": 13,
+      "end_line": 19,
+      "sha256": "004a8e63db718fb96e295302bad4ea80fe92093305a792b5aaf53ed0fff1d1aa",
+      "function_text_sha256": "2ae4e2615043511b106e4e52ba0b7ea0329baae7951369ae2b4e14cb52e95bf8",
+      "namespace_change": null
+    },
+    {
+      "file": "AtomNet-GC-CNS/losses/cns5_reference.py",
+      "symbol": "control_bases",
+      "line": 64,
+      "end_line": 82,
+      "sha256": "004a8e63db718fb96e295302bad4ea80fe92093305a792b5aaf53ed0fff1d1aa",
+      "function_text_sha256": "07311c458818a1546f5b71b24ee6ca60aa453a70a728b78af7841c1807e484d8",
+      "namespace_change": null
+    }
+  ],
+  "gc_cns/losses.py": [
+    {
+      "file": "AtomNet-GC-CNS/losses/cns_loss.py",
+      "symbol": "auxiliary_loss",
+      "line": 18,
+      "end_line": 26,
+      "sha256": "7b0e240ae4440d2dd0b6e9b11ce786d7d6184cd643258527a5cefd50306b6be2",
+      "function_text_sha256": "9bcaa656d0084e7d14749152cb3eddade95b036ec85b3cd8bb1d27e6a4a8fb7e",
+      "namespace_change": null
+    },
+    {
+      "file": "AtomNet-GC-CNS/losses/cns_loss.py",
+      "symbol": "project",
+      "line": 29,
+      "end_line": 43,
+      "sha256": "7b0e240ae4440d2dd0b6e9b11ce786d7d6184cd643258527a5cefd50306b6be2",
+      "function_text_sha256": "ddb0bda866302c13cdfd606f9127ce5c29b2b3b85c4d7573f742e995f79f3fea",
+      "namespace_change": null
+    },
+    {
+      "file": "GC-CNS-RMS-CNS/POST-CRED-S2/rms_loss.py",
+      "symbol": "rms_loss",
+      "line": 7,
+      "end_line": 18,
+      "sha256": "9f60ee22e981a432212d0f54973855af0fb49ee171e3d97961db6cc6a8e601c0",
+      "function_text_sha256": "02a0a61fc322991f3ba9c4f6c5e540e8a35ac8d3d6df0a07cd6ddda0d575fc79",
+      "namespace_change": null
+    }
+  ],
+  "gc_cns/calibration.py": [
+    {
+      "file": "AtomNet-GC-CNS/tools/cns6b_gpu.py",
+      "symbol": "grad_norm",
+      "line": 28,
+      "end_line": 34,
+      "sha256": "6327874fdb829b661d8036baaa2964854bfcaf0609aca900eed36ac5d6b05b92",
+      "function_text_sha256": "7f94eccad662d5f3e5690dbb496e8cad76f1101c5eab4ad21ce44467e2711323",
+      "namespace_change": null
+    },
+    {
+      "file": "AtomNet-GC-CNS/losses/cns6b_protocol.py",
+      "symbol": "pooled_coefficients",
+      "line": 101,
+      "end_line": 124,
+      "sha256": "44cea361688c7316f24a51ea851486587f377d9a760967c6bfff4561b00ecd01",
+      "function_text_sha256": "5bc799cf302b22dd8401482a2b7d6cbd01cc4496be00c8df0fd34025cbfa9982",
+      "namespace_change": "Local alias of frozen SCALE_RANGE"
+    },
+    {
+      "file": "ALIGNN-GC-CNS/pilot_controls_r3/common.py",
+      "symbol": "anchoring",
+      "line": 70,
+      "end_line": 87,
+      "sha256": "84a3edde7051c5fc6009025d345d979df2bc9fa2499e3462de694762b7354389",
+      "function_text_sha256": "0d48a3bae8213a9bffd47ff0281df8c6173ca4449b339cc2d28a35d922edd055",
+      "namespace_change": null
+    }
+  ],
+  "gc_cns/_frozen_statistics.py": [
+    {
+      "file": "AtomNet-GC-CNS/tools/cns7b_metrics.py",
+      "symbol": "compare_view",
+      "line": 62,
+      "end_line": 93,
+      "sha256": "f68b924887a0130b1e3b4b8321465870cd66f35a12f23b77c6caf1522f56ba50",
+      "function_text_sha256": "722f9007a1336c1767bc0c556059d6b2e8dd63d077c7383b07eb3f0a9d9fd161",
+      "namespace_change": null
+    }
+  ]
+}

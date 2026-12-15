@@ -1,0 +1,79 @@
+{
+  "authorized_arms": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "arms": {
+    "M1": {
+      "mode": "chemical",
+      "weight": 0.5
+    },
+    "M2": {
+      "mode": "random",
+      "weight": 0.5
+    },
+    "M3": {
+      "mode": "chemical",
+      "weight": 1.0512945132764513
+    },
+    "M4": {
+      "mode": "shuffled",
+      "weight": 0.500054074766767
+    }
+  },
+  "model_seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "epochs": 300,
+  "batch_size": 128,
+  "tail": 97,
+  "steps_per_epoch": 433,
+  "updates_per_job": 129900,
+  "total_new_updates": 2598000,
+  "precision": "FP32",
+  "allocator": "native default",
+  "m0_protocol_sha256": "d3b2dd766d5bf7fb503cc0f71758ecea6ae9bbf161e2985dfbe43ee0b14516aa",
+  "plan_sha256": "9618237b0fd7fd330c9cf5728436fc23437ec9c575a7bcbfdb73ddbb7cb70175",
+  "calibration_sha256": "df0a2c030b0e82f5a56bc87cf02ffc78149c4b21093924ae18059baf0cd77894",
+  "initial_and_orders": "read-only references to cns10b_m0 seed artifacts; never copied or modified",
+  "training_and_validation": "reuse pinned M0 loop, loaders, original model, optimizer and scheduler; CNS affects training objective only",
+  "projection_rng": "stateless independent SeedSequence([20261126+seed-204,global_step,3/4]); checkpoint binds seed and next global step",
+  "test_evaluation_authorized": false,
+  "formal_calibration_authorized": true,
+  "primary_test_criteria": {
+    "M3_vs_M0": {
+      "mean_relative_improvement_percent": 2,
+      "seed_wins_at_least": 4
+    },
+    "M3_vs_M2": {
+      "mean_relative_improvement_percent": 1,
+      "seed_wins_at_least": 4
+    },
+    "M3_vs_M4": {
+      "mean_relative_improvement_percent": 1,
+      "seed_wins_at_least": 4
+    }
+  },
+  "relative_improvement": "100*(control_five_seed_mean-M3_five_seed_mean)/control_five_seed_mean",
+  "supplementary": [
+    "M1_vs_M0",
+    "M1_vs_M2",
+    "M3_vs_M1"
+  ],
+  "primary_checkpoint": "Best",
+  "sensitivity_checkpoint": "Last",
+  "best_rule": "earliest strictly lowest validation MAE",
+  "diagnostics": "before update, epoch 0,50,100,150,200,250 first batch only; same forward; autograd.grad retain_graph; no parameter updates or RNG changes from diagnostics",
+  "disk_budget": {
+    "per_job_actual_checkpoint_bytes": 130464625,
+    "twenty_jobs_plus_log_reserve_bytes": 3146163412,
+    "free_bytes": 17136664576,
+    "minimum_free_bytes": 5368709120
+  }
+}

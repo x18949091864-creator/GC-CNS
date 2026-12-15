@@ -1,0 +1,318 @@
+{
+  "calibration": {
+    "batches_per_model": 6,
+    "gradient_measure": "parameter-gradient L2 norms, pooled sum of squares using FP64",
+    "historical_F3_weight": 0.7207652448634484,
+    "historical_plan_sha256": "6ea573af86f0a34548705dad66dba5e04ca1fd8e51596ed9c39e4e243a6042de",
+    "historical_result_sha256": "6ce606cd4947f45d5be50f08def5665fbff6f8479f86275611f700d38a840cc1",
+    "historical_sums": {
+      "chemical": 3.7792331002487485,
+      "mae": 18.875682399868307,
+      "random": 7.853284752161079,
+      "shuffled": 6.558209566068763
+    },
+    "model_parameter_buffer_changes_permitted": false,
+    "on_failure": "Stop and preserve the attempt. No substitution, clipping, hyperparameter search or automatic replay.",
+    "random_reference_weight": 0.5,
+    "reference_batches": 30,
+    "reference_models": 5,
+    "replay_tolerance": {
+      "basis": "CNS6B specified 1e-12 for internal receipt arithmetic only. The numerical replay limits were fixed in S2 before any replay on GPU. Any excess blocks; no post hoc relaxation.",
+      "batch_gradient_absolute": 1e-08,
+      "batch_gradient_relative": 0.0001,
+      "historical_receipt_arithmetic_relative": 1e-12,
+      "pooled_absolute": 0.0,
+      "pooled_relative": 0.0001,
+      "structural_zero": "exact"
+    },
+    "scale_range": [
+      0.1,
+      10.0
+    ],
+    "scope": "five CNS3 B0 Last60 eval references; official training only",
+    "state": "PENDING_SEPARATE_GPU_AUTHORIZATION",
+    "updates": 0,
+    "validation_or_test_labels_permitted": false,
+    "weight_formula": "0.5 * sqrt(S_random_L1 / S_RMS)"
+  },
+  "cpu_receipt_sha256": "25ff30b53400294fffad9d82cca4764e128157dd4966925f2d7ba45654f6dc29",
+  "data": {
+    "archive_sha256": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925",
+    "counts": {
+      "test_identity_only": 5569,
+      "train": 44574,
+      "validation": 5570
+    },
+    "labels": "native frozen graph cache labels (train/validation only)",
+    "no_test_cache_or_label_access": true,
+    "train_validation_cache": {
+      "train": {
+        "path": "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_train_atom_features(116d)_update01.json_electronegativity.pt",
+        "rows": 44574,
+        "sha256_from_frozen_receipt": "a39fdd5aaeba4024d098b33006c5de1252a16fde6097fcf793ae909de184aa76",
+        "verified_inode_size_mtime_ctime": [
+          64514,
+          327622073,
+          993436748,
+          1795216242193405607,
+          1795216242193405607
+        ]
+      },
+      "val": {
+        "path": "<FROZEN_ROOT>/AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_val_atom_features(116d)_update01.json_electronegativity.pt",
+        "rows": 5570,
+        "sha256_from_frozen_receipt": "ef9c27ef6277785fd466993e508f969f5ec3b1bf24927a071d2203cb4ac8b6b6",
+        "verified_inode_size_mtime_ctime": [
+          64514,
+          327622074,
+          125125856,
+          1795216244305415565,
+          1795216244305415565
+        ]
+      }
+    }
+  },
+  "disk": {
+    "additional_budget_bytes": 734003200,
+    "historical_empirical_per_seed_checkpoint_bytes": 100778806,
+    "must_leave_free_bytes": 5368709120
+  },
+  "frozen_utc": "2026-12-09T13:21:46Z",
+  "implementation_sha256": {
+    "<FROZEN_ROOT>/GC-CNS-RMS-CNS/POST-CRED-S2/preflight.py": "c2c39f51f8f3966e7bf7a80188c6e5315bf6ce9e549e0c25cdc8aeeb878253b2",
+    "<FROZEN_ROOT>/GC-CNS-RMS-CNS/POST-CRED-S2/rms_loss.py": "9f60ee22e981a432212d0f54973855af0fb49ee171e3d97961db6cc6a8e601c0",
+    "<FROZEN_ROOT>/GC-CNS-RMS-CNS/POST-CRED-S2/run_s2.sh": "fb245f59c1ab7ad5848f54527e24830a3c76afa4ccaaa7db1002b30b6ef47594",
+    "<FROZEN_ROOT>/GC-CNS-RMS-CNS/POST-CRED-S2/s2_runtime.py": "19f58d6bbaff2c8021e48ac3fbacc3ffe7dcda49843ec90e931eb664fa9855a5",
+    "<FROZEN_ROOT>/GC-CNS-RMS-CNS/POST-CRED-S2/test_cpu_resume.py": "dc15a4ff532d4120ac550b30241da81170de121eadbaaf99689eed7becffc92c"
+  },
+  "later_comparison": {
+    "evaluation_protocol": "Keep the original S1 protocol and read-only historical evaluation assets.",
+    "execution_authorized": false,
+    "metrics": [
+      "Best/Last MAE",
+      "RMSE",
+      "full-test CRSE",
+      "degrees-of-freedom-adjusted CRSE",
+      "same-composition relative energy",
+      "same-composition ranking",
+      "existing fixed cross-composition balanced-energy evaluation",
+      "training cost",
+      "negative results"
+    ],
+    "minimum_improvement_pct": 1,
+    "minimum_paired_wins_F3": 4,
+    "primary": "official Best Test MAE, F3 versus RMS-CNS",
+    "relative_improvement_pct": "100*(mean_RMS-mean_F3)/mean_RMS",
+    "timing": "Added after historical test results were known; practical threshold, no test of significance."
+  },
+  "model_computation": {
+    "basis_gradients": false,
+    "calibration_tf32": {
+      "cudnn": false,
+      "matmul": false
+    },
+    "df_weight": null,
+    "epsilon": null,
+    "loss": "MAE + lambda_RMS * (vector_norm(e - Q @ (Q.T @ e),2) / sqrt(actual_B)); cast auxiliary scalar to prediction dtype",
+    "model": "native AtomNet",
+    "model_dtype": "FP32",
+    "projection": "FP64 thin SVD and FP64 projected residual",
+    "rank_rule": "sigma > 1e-10 * sigma_max",
+    "relative_rank_threshold": 1e-10,
+    "residual": "FP32 subtraction as in F3",
+    "train_tf32": {
+      "cudnn": true,
+      "matmul": false
+    },
+    "trainable_parameter_count": 2508033,
+    "zero_semantics": "exact graph-connected zero at full row rank; vector_norm zero subgradient at zero projected residual"
+  },
+  "pairing": {
+    "epoch_order_hashes": 1500,
+    "historical_initial_parameters": {
+      "204": "13f152015cc2b3c92383c0acf498e0f96f4796d2742babb220c7363f2bc98261",
+      "205": "9e955adb5d112aa702b66bd053656a6022fd9725be95e07d2a12e8478c127883",
+      "206": "f17635aa3719ded74fbfda3f6307bcd5922d85a9502f5f9cd755d0b6b4b0436c",
+      "207": "84533d2a2239c24d1ea3eeab5c3bedbc267d11dab2d35281750411824e69d1aa",
+      "208": "a2c4520866754c901eb069581947d14f0a377c61110e98b5edfbd3abb2699ec3"
+    },
+    "historical_job_identities": {
+      "204": "95813b344ae06fb58be85ae000bf19a7f6f870688df07f6f90c74853178e1013",
+      "205": "8a995f8369c7cdd2999e5462823a03fc4dacde063daf0b466711a06f62bdc6ec",
+      "206": "fd92d651095ee8b3da5ce4e42d235d1c54a3ba0cef362de5391a2772b8f8591f",
+      "207": "c408db8d5b66135d4e84bfa50f7b60bfba79b607c3fb9b9501ae0b90c95e5938",
+      "208": "4c0e23b127043fde5bf1a3f8fca69a98ac110785a61e6805718a3c10e2ed07b5"
+    },
+    "native_F3_config": {
+      "arm_order": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "baseline": {
+        "amp": false,
+        "atom_init": "atom_features(116d)_update01",
+        "batch": 128,
+        "batch_accumulation": 1,
+        "checkpoint": {
+          "early_stopping": false,
+          "selection": "lowest official validation MAE, first tie"
+        },
+        "ddp": false,
+        "drop_last": false,
+        "early_stopping": false,
+        "edge_settings": {
+          "dim_in": 256,
+          "dim_rbf": 64,
+          "eneg_type": "newRBF",
+          "envelope": "simply",
+          "invariant": false,
+          "limitedUpdateEdge": 2,
+          "num_layers": 4,
+          "usePolynomial": 3
+        },
+        "epochs": 300,
+        "model": "AtomNet",
+        "optimizer": {
+          "betas": [
+            0.9,
+            0.98
+          ],
+          "eps": 1e-08,
+          "lr": 0.001,
+          "type": "AdamW",
+          "weight_decay": 0.01
+        },
+        "pbc": {
+          "graph": "existing official cache",
+          "max_neighbours": -1,
+          "radius_angstrom": 5
+        },
+        "run_options": [
+          "--dataset",
+          "jarvis",
+          "--figshare_target",
+          "formation_energy_peratom",
+          "--threads",
+          "10",
+          "--workers",
+          "5",
+          "--epochs",
+          "300",
+          "--atom_init",
+          "atom_features(116d)_update01",
+          "--useElectronegativity",
+          "--batch",
+          "128",
+          "--disableUpdateEdge",
+          "--limitedUpdateEdge",
+          "2",
+          "--envelope_type",
+          "simply",
+          "--electronegativity_type",
+          "newRBF"
+        ],
+        "scheduler": {
+          "max_lr": 0.001,
+          "other_args": "official PyTorch 2.1.2 defaults",
+          "pct_start": 0.01,
+          "steps_per_arm": 104700,
+          "type": "OneCycleLR"
+        },
+        "swa": false,
+        "torch_threads": 10,
+        "train_workers": 5
+      },
+      "batch": 128,
+      "controls": "same seed and global optimizer step as CNS6B; no stateful RNG",
+      "epochs": 300,
+      "gradient_diagnostic_batch": 0,
+      "gradient_diagnostic_zero_based_epochs": [
+        0,
+        59,
+        119,
+        179,
+        239,
+        299
+      ],
+      "loader": "native RandomSampler on global PyTorch CPU stream, 5 persistent workers; private worker generators for restart isolation",
+      "mandatory_test_guard": true,
+      "manual_launch_only": true,
+      "no_global_timeout": true,
+      "output_checkpoint_policy": "two atomic epoch commits; best embedded throughout; stable best.ckpt and last.ckpt on completion",
+      "schema": "CNS7A-v1",
+      "seed_order": [
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "seed_split": 123,
+      "selection": "lowest full official validation MAE, earliest tie, zero-based epoch",
+      "steps_per_epoch": 349,
+      "target": {
+        "field": "formation_energy_peratom",
+        "loss": "MAE",
+        "normalization": "none",
+        "units": "eV/atom"
+      },
+      "train_rows": 44574,
+      "validation_metric": "FP32 batch mean absolute error sample-weighted across batches",
+      "validation_rows": 5570
+    },
+    "rng_and_loader": "CNS7 native RandomSampler on global CPU RNG; worker seed draws emulated exactly and private worker generators recovered. Five persistent workers; pin_memory=True.",
+    "tail_identity": "official train cache index -> archive SHA256 + raw index"
+  },
+  "phase_1_prohibits_gpu": true,
+  "resume": {
+    "best": "lowest full Validation MAE, earliest tie",
+    "checkpoints": "two atomic epoch snapshots and SHA256 receipt; embedded best and full training state",
+    "granularity": "last complete epoch only",
+    "last_epoch": 300,
+    "restore": [
+      "model",
+      "optimizer",
+      "OneCycleLR",
+      "Python/NumPy/PyTorch CPU and CUDA RNG",
+      "private workers RNG",
+      "epoch cursor",
+      "best",
+      "training history"
+    ]
+  },
+  "s1_report_sha256": {
+    "00_S1_DECISION.md": "dbb0783820d4d587a5c0627f7b780118e130a1ab53fe7e51a1f336c8380d374d",
+    "01_RELATED_WORK_NOVELTY_MATRIX.md": "86238f945b73d1d5cb165e95f957e5413386fae9d5d01d4d585aa352f808476a",
+    "02_CONSOLIDATED_EVIDENCE.md": "97897a332d66535fd56f553deb3a68ba0d26c494685670c3ee9e5b60930c576e",
+    "03_OFFLINE_CONTROL_RESULTS.md": "c579ed8f015e37515e6577ebdf5d262999ce2163d8b625aa854812e2402704f8",
+    "04_RMS_CANDIDATE_PROTOCOL.md": "577a1e7476baeb7e3cb610183c08cca34357156b972f380e942681cd69470e3e",
+    "05_REVISED_MANUSCRIPT_CLAIMS.md": "df34174565fdd59ebf2efb5178a2fc12ce55f6c2a4cdc00d81bde83471afcfa9",
+    "06_EXECUTION_LOG.md": "02f2a6cb43a680071da3d0d5bcd2c5d2a74e0dd0203a55736a1293901d43cb6c"
+  },
+  "schema": "POST-CRED-S2-v1",
+  "scope": {
+    "arm": "RMS-CNS",
+    "batch_size": 128,
+    "dataset": "JARVIS dft_3d_2021",
+    "drop_last": false,
+    "epochs": 300,
+    "formal_model_maximum": 5,
+    "formal_test_authorized": false,
+    "formal_update_maximum": 523500,
+    "seeds": [
+      204,
+      205,
+      206,
+      207,
+      208
+    ],
+    "tail": 30,
+    "target": "formation_energy_peratom",
+    "unit": "eV/atom",
+    "updates_per_epoch": 349,
+    "updates_per_seed": 104700
+  },
+  "status_before_first_formal_update": "CPU_PREFLIGHT_PASS_PENDING_GPU_VALIDATION_AND_AUTHORIZATION"
+}

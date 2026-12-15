@@ -1,0 +1,116 @@
+{
+  "authorized_models": [
+    "M0"
+  ],
+  "test_evaluation_authorized": false,
+  "formal_calibration_authorized": false,
+  "original_config_sha256": "46fe078e8de3f4fe7e96c5016e85a287e53fab1c7470d5502705234eee484d17",
+  "original_args": {
+    "seed": 235,
+    "name": "megnet_formation_energy",
+    "batch": 128,
+    "batch_accumulation": 1,
+    "dataset": "megnet",
+    "dataset_path": "dataset/jarvis/",
+    "inference": false,
+    "inference_path": "dataset/inference/",
+    "inference_data_path": "dataset/inference/inference_data.json",
+    "inference_results_path": "dataset/inference/inference_results.json",
+    "cif_primitive": false,
+    "figshare_target": "e_form",
+    "wandb_project": "please fill your project name",
+    "wandb_entity": "please fill your entity name",
+    "loss": "MAE",
+    "epochs": 300,
+    "lr": 0.001,
+    "warmup": 0.01,
+    "model": "AtomNet",
+    "max_neighbours": -1,
+    "radius": 5.0,
+    "num_layers": 4,
+    "dim_in": 256,
+    "dim_rbf": 64,
+    "invariant": false,
+    "disable_envelope": true,
+    "threads": 10,
+    "workers": 5,
+    "atom_init": "atom_features(116d)_update01",
+    "usePolynomial": 3,
+    "disableUpdateEdge": true,
+    "limitedUpdateEdge": 2,
+    "newEnvelope": true,
+    "envelope_type": "simply",
+    "normalized_Polynomial": false,
+    "useSWA": false,
+    "swa_epochs": 20,
+    "useElectronegativity": true,
+    "normalizedElectronegativity": false,
+    "onlyAtomFeaUpdate": false,
+    "ig": false,
+    "electronegativity_type": null
+  },
+  "model_seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "epochs": 300,
+  "batch_size": 128,
+  "steps_per_epoch": 433,
+  "updates_per_seed": 129900,
+  "total_updates": 649500,
+  "counts": {
+    "train": 55393,
+    "validation": 6923,
+    "test": 6923
+  },
+  "unit": "eV/atom",
+  "cns": "off",
+  "precision": "FP32",
+  "allocator": "native default",
+  "drop_last": false,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "weight_decay": 0.01
+  },
+  "scheduler": {
+    "name": "OneCycleLR",
+    "total_steps": 129900,
+    "pct_start": 0.01
+  },
+  "initialization": "same per-seed initial.pt and complete RNG for all future arms",
+  "order": "orders.npy; verified against original torch shuffle=True persistent workers=5; separate loader RNG avoids modifying model RNG; original model has no stochastic layers",
+  "loading": "train/validation shard containers preloaded once per seed, fork workers=5 persistent pin_memory=True; no test loader; tensors unchanged",
+  "best_rule": "strictly lowest full-precision sample-weighted validation MAE; ties keep earliest epoch",
+  "last_rule": "epoch 300",
+  "resume": "two atomic checkpoint slots with SHA pointer; complete model/optimizer/scheduler/RNG/epoch/batch/partial metrics/best; no silent reinitialization",
+  "checkpoint_interval_updates": 25,
+  "future_aux_rng": "independent RNG required; cannot alter model or explicit sample ordering",
+  "coverage_range": [
+    0.8778546025671113,
+    0.8802014694997563
+  ],
+  "source_pins": {
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/cns10b_m0.py": "a23fc714b01226e316d1ccccf0be0a422178778ca5cddb598543a5f288709b91",
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/run_cns10b_m0.sh": "14441e40be27946bd30c800ed5d19a74c29242ca21c48e144c6c982bbacafddd",
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/test_cns10b_m0.py": "090b8972332f8d24c98222e083d5f7ecd526fbc5e2d9f73ef9fe478201c727cf"
+  },
+  "data_pins": {
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/CNS10A_MP_CONFIG.json": "46fe078e8de3f4fe7e96c5016e85a287e53fab1c7470d5502705234eee484d17",
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/CNS10A_SPLIT_MANIFEST.json": "c371da747b2ea726a9cbf271a4c6910df8597a816258e1b1a8e166c8cd43d273",
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/CNS10A_GRAPH_IDENTITIES.json": "f10ba37db297cfc8774dce7348d025665af92e14002f431e771333fdf9023c0c",
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/CNS10A_COMPOSITION.npz": "9f65b61a475212a845e47eb7ce87aceb8087123e41b0729373cd5e764f06a949",
+    "<FROZEN_ROOT>/AtomNet-MP-GC-CNS/CNS10B_M0_INITIAL_STATES_MANIFEST.json": "cab103176757b9b4cd204a06928c523dbced225e9b0f64c4bc793d6e66dafb03"
+  },
+  "disk_budget_bytes": 2147483648,
+  "estimated_storage_bytes": 1342229680,
+  "initial_model_tensor_bytes": 10001956,
+  "min_free_bytes": 5368709120
+}

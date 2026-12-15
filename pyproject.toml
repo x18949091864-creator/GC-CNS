@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gc-cns-research"
+version = "1.0.0"
+description = "Stoichiometric null-space auxiliary supervision research code"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "torch>=2.1,<3"]
+
+[tool.setuptools.packages.find]
+include = ["gc_cns*"]

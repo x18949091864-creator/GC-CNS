@@ -1,0 +1,218 @@
+{
+  "backbone": "atomnet",
+  "dataset": "jarvis",
+  "task": "formation",
+  "split_totals": {
+    "train": 44574,
+    "validation": 5570,
+    "test": 5569
+  },
+  "samples": [
+    {
+      "split": "train",
+      "split_position_zero_based": 0,
+      "raw_index": 45770,
+      "sample_id": "JVASP-21450",
+      "target": -0.50496,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "train",
+      "split_position_zero_based": 22287,
+      "raw_index": 45100,
+      "sample_id": "JVASP-38476",
+      "target": 0.36398,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "train",
+      "split_position_zero_based": 44573,
+      "raw_index": 11497,
+      "sample_id": "JVASP-1375",
+      "target": -0.52731,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 0,
+      "raw_index": 8987,
+      "sample_id": "JVASP-68836",
+      "target": 0.58743,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 2785,
+      "raw_index": 17788,
+      "sample_id": "JVASP-50726",
+      "target": -1.8684,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 5569,
+      "raw_index": 24391,
+      "sample_id": "JVASP-5650",
+      "target": -1.69125,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 0,
+      "raw_index": 37131,
+      "sample_id": "JVASP-38636",
+      "target": -0.02379,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 2784,
+      "raw_index": 34225,
+      "sample_id": "JVASP-35388",
+      "target": -0.58882,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 5568,
+      "raw_index": 3431,
+      "sample_id": "JVASP-90134",
+      "target": -0.58705,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    }
+  ],
+  "full_order_identity_sidecars": {
+    "train": true,
+    "validation": true,
+    "test": true
+  },
+  "historical_input_files": {
+    "AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_train_atom_features(116d)_update01.json_electronegativity.pt": {
+      "sha256": "a39fdd5aaeba4024d098b33006c5de1252a16fde6097fcf793ae909de184aa76",
+      "bytes": 993436748
+    },
+    "AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_val_atom_features(116d)_update01.json_electronegativity.pt": {
+      "sha256": "ef9c27ef6277785fd466993e508f969f5ec3b1bf24927a071d2203cb4ac8b6b6",
+      "bytes": 125125856
+    },
+    "AtomNet-main/AtomNet/dataset/jarvis/processed/dft_3d_2021_5.0_-1_formation_energy_peratom_123_test_atom_features(116d)_update01.json_electronegativity.pt": {
+      "sha256": "e36b00d35bec07b6defe6c5ea9860c3c8068459978902b6b85bd00e161cd8c87",
+      "bytes": 124357750
+    }
+  },
+  "scope": "Three deterministic positions (first, middle, last) per split. Formation cache geometry and labels only.",
+  "jarvis_pyg_order_basis": "Shared frozen JARVIS identity sidecar plus exact sampled PyG payload position",
+  "tolerances": {
+    "geometry_atol": 2e-06,
+    "inferred_periodic_integer_atol": 2e-05
+  },
+  "status": "PASS"
+}

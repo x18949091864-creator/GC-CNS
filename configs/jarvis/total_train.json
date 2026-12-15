@@ -1,0 +1,188 @@
+{
+  "arms": {
+    "E0": "MAE",
+    "E1": "MAE + lambda_C * mean(abs(P_C e))"
+  },
+  "batch_size": 128,
+  "calibration": {
+    "batches": 30,
+    "formula": "lambda_C=0.5*G_R/G_C",
+    "gradient": "parameter L2 norm, FP64 RMS over all batches",
+    "plan_sha256": "d38c18ac2d82e5446faecab455d23b77c33ee308319aba7e475c30198bf83a29",
+    "reference": "five E0 Last, eval mode",
+    "reference_lambda": 0.5,
+    "rng": "independent SeedSequence per seed and frozen step",
+    "rule": "CNS6B dispersed positions in frozen native epoch 300; includes tail",
+    "scale_range": [
+      0.1,
+      10.0
+    ]
+  },
+  "checkpoints": "two SHA-verified atomic rolling slots; initial, first update, each epoch, safe stop",
+  "data": {
+    "field": "optb88vdw_total_energy",
+    "normalization": "none",
+    "sealed_test": 5569,
+    "split_seed": 123,
+    "train": 44574,
+    "unit": "eV/atom",
+    "validation": 5570
+  },
+  "disk_budget": {
+    "budget_bytes": 1593189705,
+    "by_component_bytes": {
+      "atomic_stage_allowance": 100663296,
+      "five_inits": 50403725,
+      "five_int32_orders": 267445024,
+      "metadata_metrics_logs_and_growth": 167772160,
+      "ten_best": 100641110,
+      "ten_last": 100687190,
+      "twenty_recovery_slots": 805577200
+    },
+    "pilot_checkpoint_bytes_max": {
+      "best.pt": 10064111,
+      "last.pt": 10068719,
+      "resume_0.pt": 40278732,
+      "resume_1.pt": 40278988
+    },
+    "pilot_initial_bytes_max": 10080745
+  },
+  "drop_last": false,
+  "epochs": 300,
+  "gpu_allocator": "default",
+  "gradient_diagnostics": "E1 first batch in epochs 1,60,120,180,240,300",
+  "initialization": "fresh CNS7 AtomNet CPU state; five native state digests verified; complete RNG saved",
+  "loading": "original mmap PyG graph cache, five persistent pinned workers, private worker generators",
+  "manifest_sha256": "4c5b57abb7a8d15dd733995d433a83de3906227fef974928fa2916edfef112f5",
+  "min_disk_free_bytes": 5368709120,
+  "model": {
+    "accumulation": 1,
+    "amp": false,
+    "arguments": {
+      "atom_init": "atom_features(116d)_update01",
+      "dim_in": 256,
+      "dim_rbf": 64,
+      "invariant": false,
+      "num_layers": 4,
+      "radius": 5.0,
+      "use_envelope": true
+    },
+    "fp32": true,
+    "graph": {
+      "graph": "existing official cache",
+      "max_neighbours": -1,
+      "radius_angstrom": 5
+    },
+    "graphgym": {
+      "NormLayer": "LN",
+      "disableUpdateEdge": true,
+      "eneg_type": "newRBF",
+      "envelope_type": "simply",
+      "invariant": false,
+      "limitedUpdateEdge": 2,
+      "loss": "MAE",
+      "lr": 0.001,
+      "newEnvelope": true,
+      "normalizedElectronegativity": false,
+      "normalized_Polynomial": false,
+      "onlyAtomFeaUpdate": false,
+      "params_count": 2508033,
+      "radius": 5.0,
+      "useElectronegativity": true,
+      "usePolynomial": 3,
+      "useSWA": false,
+      "warmup": 0.01
+    },
+    "parameters": 2508033,
+    "swa": false,
+    "tf32": false
+  },
+  "optimizer": {
+    "defaults": {
+      "amsgrad": false,
+      "betas": [
+        0.9,
+        0.98
+      ],
+      "capturable": false,
+      "differentiable": false,
+      "eps": 1e-08,
+      "foreach": null,
+      "fused": null,
+      "lr": 0.001,
+      "maximize": false,
+      "weight_decay": 0.01
+    },
+    "name": "AdamW"
+  },
+  "order": "explicit compact replay of all 1500 actual CNS7 native order SHA256; identical boundaries",
+  "scheduler": {
+    "anneal_strategy": "cos",
+    "base_momentum": 0.85,
+    "cycle_momentum": true,
+    "div_factor": 25,
+    "final_div_factor": 10000,
+    "initial_state": {
+      "_get_lr_called_within_step": false,
+      "_last_lr": [
+        3.9999999999999996e-05
+      ],
+      "_schedule_phases": [
+        {
+          "end_lr": "max_lr",
+          "end_momentum": "base_momentum",
+          "end_step": 1046.0,
+          "start_lr": "initial_lr",
+          "start_momentum": "max_momentum"
+        },
+        {
+          "end_lr": "min_lr",
+          "end_momentum": "max_momentum",
+          "end_step": 104699,
+          "start_lr": "max_lr",
+          "start_momentum": "base_momentum"
+        }
+      ],
+      "_step_count": 1,
+      "anneal_func": "torch.optim.lr_scheduler.OneCycleLR._annealing_cos",
+      "base_lrs": [
+        4e-05
+      ],
+      "cycle_momentum": true,
+      "last_epoch": 0,
+      "total_steps": 104700,
+      "use_beta1": true,
+      "verbose": false
+    },
+    "max_lr": 0.001,
+    "max_momentum": 0.95,
+    "name": "OneCycleLR",
+    "pct_start": 0.01,
+    "three_phase": false,
+    "total_steps": 104700
+  },
+  "schema": "CNS15E-v1",
+  "seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "statistics": {
+    "formal_test": "governed separately by sealed CNS15F protocol",
+    "last": "epoch 300",
+    "primary": "lowest full Validation MAE (FP32 batch mean sample-weighted), earliest tie",
+    "relative": "100*(Mean_E0-Mean_E1)/Mean_E0",
+    "sd": "sample SD (ddof=1)",
+    "staged_validation_gate": "mean improvement >=2% and wins >=4/5; record regardless of outcome",
+    "units": "eV/atom",
+    "win": "strictly lower"
+  },
+  "tail_rows": 30,
+  "test_execution_authorized": false,
+  "test_protocol_sha256": "07b9763ec796c77edc2dad1900a14816e94d7a7b5dc0ff83c7e1f219115b735d",
+  "updates_per_epoch": 349,
+  "updates_per_model": 104700,
+  "updates_total": 1047000
+}

@@ -1,0 +1,105 @@
+{
+  "status": "FROZEN_BEFORE_TEST_LABEL_RELEASE",
+  "user_authorized": true,
+  "asset_sha256": "f23e94d343f42afabc2dcfdb552b9ead24fb5c2d77626c083ec2f38ca6793e44",
+  "test_identity_sha256": "1ad99c36b4e0603f1f24e975934c7e975b8c19e7ca087c2862802a9a6e41d706",
+  "arm_order": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "seeds": [
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "unit": "eV/atom",
+  "checkpoints": [
+    "best",
+    "last"
+  ],
+  "primary": "official best",
+  "last_sensitivity": true,
+  "gates": {
+    "M3_vs_M0": {
+      "mean_relative_improvement_percent": 2,
+      "seed_wins_at_least": 4
+    },
+    "M3_vs_M2": {
+      "mean_relative_improvement_percent": 1,
+      "seed_wins_at_least": 4
+    },
+    "M3_vs_M4": {
+      "mean_relative_improvement_percent": 1,
+      "seed_wins_at_least": 4
+    }
+  },
+  "comparisons": [
+    [
+      "M3",
+      "M0"
+    ],
+    [
+      "M3",
+      "M2"
+    ],
+    [
+      "M3",
+      "M4"
+    ],
+    [
+      "M1",
+      "M0"
+    ],
+    [
+      "M1",
+      "M2"
+    ],
+    [
+      "M3",
+      "M1"
+    ]
+  ],
+  "batching": {
+    "size": 128,
+    "tail": 11,
+    "preserve_cache_order": true,
+    "dtype": "FP32",
+    "inference_mode": true
+  },
+  "test_targets": "original archived e_form by stable identity; y_true uses native FP32 graph target representation; y_true_archive retains original value; never use placeholder",
+  "counts": {
+    "train": 55393,
+    "validation": 6923,
+    "test": 6923
+  },
+  "views": {
+    "official": 6923,
+    "confirmed_only": 6916,
+    "conservative": 6908
+  },
+  "dedup": "confirmed: exact ordered-crystal audit entries sharing train/validation; conservative additionally excludes primitive-equivalence candidates; cross-split only, no claim all candidates are leakage",
+  "metrics": [
+    "mae",
+    "rmse",
+    "mean_signed_error",
+    "median_absolute_error",
+    "p90_absolute_error",
+    "p95_absolute_error"
+  ],
+  "bootstrap": {
+    "seed": 20261126,
+    "draws": 2000,
+    "rng": "PCG64",
+    "cluster": "primitive composition; cluster pairs share draws and retain sample-size weights",
+    "seed_weight": "mean five seed abs errors before bootstrap",
+    "nominal_confidence": 0.95,
+    "primary_family_confidence": 0.9833333333333333
+  },
+  "formula": "100*(mean_control-mean_candidate)/mean_control; strict positive per-seed improvement wins",
+  "statistic_limit": "sample uncertainty conditional on existing trained checkpoints; 5 seeds remain limited"
+}

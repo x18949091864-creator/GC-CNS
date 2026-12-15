@@ -1,0 +1,10 @@
+# Linux reference stack. Install matching DGL 2.1.0 for torch 2.2.1 separately.
+numpy==1.26.4
+torch==2.2.1
+torchdata==0.7.1
+jarvis-tools==2024.3.24
+pydantic==2.6.4
+pydantic-settings==2.2.1
+pandas
+matplotlib
+tqdm

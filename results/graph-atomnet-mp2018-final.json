@@ -1,0 +1,242 @@
+{
+  "backbone": "atomnet",
+  "dataset": "mp2018",
+  "task": "formation",
+  "split_totals": {
+    "train": 55393,
+    "validation": 6923,
+    "test": 6923
+  },
+  "samples": [
+    {
+      "split": "train",
+      "split_position_zero_based": 0,
+      "raw_index": 27831,
+      "sample_id": "mp-569112",
+      "target": -0.7987409808924992,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "train",
+      "split_position_zero_based": 27696,
+      "raw_index": 47840,
+      "sample_id": "mp-769148",
+      "target": -0.9845752087362508,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "train",
+      "split_position_zero_based": 55392,
+      "raw_index": 3376,
+      "sample_id": "mp-10761",
+      "target": 0.05426513499999963,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 0,
+      "raw_index": 42625,
+      "sample_id": "mp-761820",
+      "target": -2.886555487692308,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 3461,
+      "raw_index": 46931,
+      "sample_id": "mp-767474",
+      "target": -2.7636652297619047,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "validation",
+      "split_position_zero_based": 6922,
+      "raw_index": 40169,
+      "sample_id": "mp-754107",
+      "target": -2.1940296235,
+      "label_source": "cached formation target",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 0,
+      "raw_index": 7252,
+      "sample_id": "mp-18192",
+      "target": -0.565801795,
+      "label_source": "SHA256-bound archived scoring labels; native held cache uses a placeholder",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 3461,
+      "raw_index": 39446,
+      "sample_id": "mp-744672",
+      "target": -2.4506352762867736,
+      "label_source": "SHA256-bound archived scoring labels; native held cache uses a placeholder",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    },
+    {
+      "split": "test",
+      "split_position_zero_based": 6922,
+      "raw_index": 6863,
+      "sample_id": "mp-17481",
+      "target": -3.2653387110833334,
+      "label_source": "SHA256-bound archived scoring labels; native held cache uses a placeholder",
+      "checks": {
+        "x": true,
+        "pos": true,
+        "cell": true,
+        "edge_index": true,
+        "natoms": true,
+        "distance": true,
+        "direction": true,
+        "electronegativity": true,
+        "label": true,
+        "periodic_integer_images_recovered": true
+      }
+    }
+  ],
+  "full_order_identity_sidecars": {
+    "train": true,
+    "validation": true,
+    "test": true
+  },
+  "historical_input_files": {
+    "AtomNet-MP-GC-CNS/cache/train_00000.pt": {
+      "sha256": "13d8c8815a9972b2c5e44373727d12c375a790e116ca50ae501f7e77b133987a",
+      "bytes": 17885898
+    },
+    "AtomNet-MP-GC-CNS/cache/train_27648.pt": {
+      "sha256": "31fadaacdefc3553cb4d89b1e93fb8b8eb150f21a312515d02c05470279d1767",
+      "bytes": 15952266
+    },
+    "AtomNet-MP-GC-CNS/cache/train_55296.pt": {
+      "sha256": "8ad5bc70b774b4e0ef66642895ab48e0acc5243ee09025dec66af2ecd9238ad9",
+      "bytes": 6490250
+    },
+    "AtomNet-MP-GC-CNS/cache/validation_00000.pt": {
+      "sha256": "ae712787652b894c38e73fb29effdcfa9769c063995047f4b44074b60432afff",
+      "bytes": 16730818
+    },
+    "AtomNet-MP-GC-CNS/cache/validation_03328.pt": {
+      "sha256": "c5ba2ce5ffd1838dea414d555f1ce49e57422796de54e805958ac437abe2a15b",
+      "bytes": 17484354
+    },
+    "AtomNet-MP-GC-CNS/cache/validation_06912.pt": {
+      "sha256": "4b67fafdf3c2ffb41c11aa6a3f32b2fbee193ffe7a99b9891687e360a1d0ebbd",
+      "bytes": 1046530
+    },
+    "AtomNet-MP-GC-CNS/cache/test_00000.pt": {
+      "sha256": "97b3d8f7aafa525c105fb392190b9925253da3ae6b52b8357b4345580e88a937",
+      "bytes": 17019186
+    },
+    "AtomNet-MP-GC-CNS/cache/test_03328.pt": {
+      "sha256": "165bb6174660ca84c0020e6dcb6a26b2ebb4f192faf1ecb78dac5904d245e6ed",
+      "bytes": 17563570
+    },
+    "AtomNet-MP-GC-CNS/cache/test_06912.pt": {
+      "sha256": "0c67c789a957cd56be6a14c7f853b2c5c8f00ca9f5e43a2e0482b22ed9bbb3ba",
+      "bytes": 824370
+    }
+  },
+  "scope": "Three deterministic positions (first, middle, last) per split. Formation cache geometry and labels only.",
+  "jarvis_pyg_order_basis": "Shared frozen JARVIS identity sidecar plus exact sampled PyG payload position",
+  "tolerances": {
+    "geometry_atol": 2e-06,
+    "inferred_periodic_integer_atol": 2e-05
+  },
+  "status": "PASS"
+}
