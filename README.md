@@ -1,5 +1,7 @@
 # GC-CNS
 
+[![Zenodo v1.1.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25593546.svg)](https://doi.org/10.5281/zenodo.25593546)
+
 **Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction**
 
 Huaijuan Zang, Jiawei Xu*, Jing Jin, Jiajia Xu
@@ -52,6 +54,7 @@ The mathematical formulation and its relationship to elemental reference-energy 
 | `examples/` | Minimal examples for integrating CNS into existing models |
 | `requirements/` | Software dependencies |
 | `results/reference/` | Reference experimental results and statistical summaries |
+| `reproducibility/v1.1.0/` | Reproduction scripts and protocols for the Zenodo v1.1.0 archive |
 | `scripts/` | Data processing, training and evaluation scripts |
 | `tests/` | Numerical and interface tests |
 | `THIRD_PARTY_LICENSES/` | Upstream software license notices |
@@ -216,6 +219,16 @@ Additional experimental results and statistical summaries are provided in [resul
 
 ## Research data and reproducibility materials
 
+Download `GC-CNS_Research_Data_v1.1.0.zip` and its data dictionary from the [Zenodo v1.1.0 release](https://doi.org/10.5281/zenodo.25593546). The [concept DOI](https://doi.org/10.5281/zenodo.25220653) links to all versions.
+
+### v1.1.0 reproducibility materials
+
+The [Zenodo v1.1.0 release](https://doi.org/10.5281/zenodo.25593546) adds H3 expanded-candidate-pool convex-hull evaluation on held-out test structures, five MP2018 RMS-CNS seeds, and direct balanced-contrast supervision (DBCS) on JARVIS-DFT and MP2018. It also adds retrospective unseen reduced-formula and unseen exact chemical-system analyses, paired-seed hull intervals, and updated mathematical checks and figure scripts.
+
+See the [v1.1.0 replay instructions](reproducibility/v1.1.0/README.md) and [changelog](reproducibility/v1.1.0/CHANGELOG_v1.1.0.md). Numerical reproduction uses saved predictions and needs no retraining. Model checkpoints are not included. Inference and training require the relevant external assets and pinned backbone environments.
+
+### v1.0.0 archive
+
 The [Zenodo research dataset v1.0.0](https://doi.org/10.5281/zenodo.25220654) was published on 15 December 2026.
 It includes 72 original Best-checkpoint prediction files for the core formation energy runs,
 structure-level DFT reference values, split identities, gradient calibration records, fixed
@@ -244,6 +257,8 @@ If you use this software or its associated research materials, please cite:
 Huaijuan Zang, Jiawei Xu, Jing Jin, and Jiajia Xu. *Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction*. Manuscript, 2026.
 
 Citation metadata are provided in [CITATION.cff](CITATION.cff).
+
+Cite the [Zenodo v1.1.0 release](https://doi.org/10.5281/zenodo.25593546) (DOI `10.5281/zenodo.25593546`) when using the v1.1.0 research data or reproducibility materials.
 
 Please also cite the original datasets and backbone implementations according to their respective citation requirements.
 
