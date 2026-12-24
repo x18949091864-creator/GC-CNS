@@ -1,7 +1,7 @@
 
 cff-version: 1.2.0
 message: "If you use this software in your research, please cite it using the following metadata."
-title: "Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction"
+title: "Stoichiometric Null-Space Supervision for Crystal Formation Energy Prediction"
 version: "1.0.0"
 type: software
 

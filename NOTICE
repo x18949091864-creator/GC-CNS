@@ -1,7 +1,7 @@
 
 GC-CNS
 
-Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction
+Stoichiometric Null-Space Supervision for Crystal Formation Energy Prediction
 
 The original GC-CNS software contributions are distributed under
 the MIT License. See LICENSE for details.

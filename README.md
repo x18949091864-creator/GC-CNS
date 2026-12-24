@@ -2,7 +2,7 @@
 
 [![Zenodo v1.1.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25593546.svg)](https://doi.org/10.5281/zenodo.25593546)
 
-**Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction**
+**Stoichiometric Null-Space Supervision for Crystal Formation Energy Prediction**
 
 Huaijuan Zang, Jiawei Xu*, Jing Jin, Jiajia Xu
 
@@ -254,7 +254,7 @@ Core numerical checks and reference result reproduction are distinguished from c
 
 If you use this software or its associated research materials, please cite:
 
-Huaijuan Zang, Jiawei Xu, Jing Jin, and Jiajia Xu. *Stoichiometric null-space auxiliary supervision: A projection-based approach to crystal formation energy prediction*. Manuscript, 2026.
+Huaijuan Zang, Jiawei Xu, Jing Jin, and Jiajia Xu. *Stoichiometric Null-Space Supervision for Crystal Formation Energy Prediction*. Manuscript, 2026.
 
 Citation metadata are provided in [CITATION.cff](CITATION.cff).
 
